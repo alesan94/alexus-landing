@@ -414,7 +414,7 @@ details{border-bottom:1px solid rgba(225,6,0,.2)}
 <footer id="privacidad"><div class="wrap">
   <div class="aviso"><strong>Aviso importante.</strong> Contenido educativo. No es asesoramiento financiero ni una recomendación de inversión. Invertir conlleva riesgo de pérdida. Los ejemplos con rentabilidad son hipotéticos y no están garantizados. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
   <p><strong>Política de privacidad (resumen).</strong> Responsable: Alejandro Santana Marrero, NIF 45349182J. Contacto: ale.santanamarrero@gmail.com. Finalidad: gestionar tu solicitud de llamada y, si lo aceptas, enviarte contenido educativo. Base legal: tu consentimiento (art. 6.1.a RGPD). Conservación: mientras dure la relación o hasta que lo retires. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo al contacto indicado, y reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
-  <p style="margin-top:12px"><strong>Transparencia.</strong> Si más adelante te recomiendo registrarte en una plataforma, te lo diré claramente y, si el enlace es de referido, también: en ese caso podría recibir una comisión. Nunca te pediré dinero para hablar conmigo.</p>
+  <p style="margin-top:12px"><strong>Transparencia.</strong> Si más adelante te recomiendo registrarte en una plataforma, te lo diré claramente y, si el enlace es de referido, también te lo indicaré: «Enlace de referido · Formo parte de Universe Pro». Nunca te pediré dinero para hablar conmigo.</p>
   <p style="margin-top:18px">© ALEXUS · Instagram @AlexusCripto · YouTube ALEXUS</p>
 </div></footer>
 <a class="btn fijo" id="fijo" href="#reserva">Reservar llamada gratuita</a>
@@ -427,6 +427,13 @@ var CONFIG = {
   CALENDARIO_URL: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP"  // enlace de reserva (Calendly, Cal.com, Google Calendar…)
 };
 var $ = function(id){ return document.getElementById(id); };
+var REF = (function(){
+  var p = new URLSearchParams(location.search), keys = ['ref','utm_source','utm_medium','utm_campaign','utm_content'], out = [];
+  keys.forEach(function(k){ var v = (p.get(k)||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,64); if(v) out.push(k==='ref' ? v : k+'='+v); });
+  var r = out.join('|');
+  try { if(r) sessionStorage.setItem('alexus_ref', r); else r = sessionStorage.getItem('alexus_ref') || ''; } catch(_){}
+  return r || 'directo';
+})();
 if (!CONFIG.FORM_URL || !CONFIG.CALENDARIO_URL) $('prueba').style.display = 'block';
 function paso(n){
   $('form').style.display = n===1 ? 'block' : 'none';
@@ -446,7 +453,8 @@ $('form').addEventListener('submit', async function(e){
       var body = new URLSearchParams({
         'entry.13954261': n, 'entry.1057197500': m, 'entry.1402303888': t,
         'entry.841966035': 'Privacidad: SI; contenido: ' + ($('ok2').checked ? 'SI' : 'NO'),
-        'entry.507485429': new Date().toISOString()
+        'entry.507485429': new Date().toISOString(),
+        'entry.2112854113': REF
       });
       // Google Forms no devuelve respuesta legible desde otra web (modo no-cors): si no falla la red, se da por enviado.
       await fetch(CONFIG.FORM_URL, {method:'POST', mode:'no-cors', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: body});
