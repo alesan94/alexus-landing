@@ -3,273 +3,108 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ALEXUS · Educación financiera sin humo</title>
-<meta name="description" content="Aprende cómo funciona el dinero y las inversiones, con sus riesgos. Reserva una llamada y te cuento lo que hacemos en la comunidad.">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="icono-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#050505"><meta property="og:type" content="website"><meta property="og:url" content="https://alesan94.github.io/alexus-landing/"><meta property="og:site_name" content="ALEXUS"><meta property="og:title" content="Deja de depender solo de tu sueldo · ALEXUS"><meta property="og:description" content="Educación financiera sin humo. Reserva una llamada gratuita y te explico cómo funciona TORTUGA, con sus riesgos a la vista."><meta property="og:image" content="https://alesan94.github.io/alexus-landing/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<title>ALEXUS · Entiende tu dinero antes de que otros decidan por ti</title>
+<meta name="description" content="Educación financiera sin humo desde Gran Canaria. Únete gratis, descarga la guía o reserva una llamada. Sin promesas de rentabilidad.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="icono-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#050505">
+<meta property="og:type" content="website"><meta property="og:url" content="https://alesan94.github.io/alexus-landing/"><meta property="og:site_name" content="ALEXUS"><meta property="og:title" content="Entiende tu dinero antes de que otros decidan por ti · ALEXUS"><meta property="og:description" content="Educación financiera sin humo desde Gran Canaria. Únete gratis o descarga la guía. Con los riesgos a la vista."><meta property="og:image" content="https://alesan94.github.io/alexus-landing/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{--rojo:#E10600;--rojo2:#ff2a1f;--negro:#050505;--n2:#0e0e0e;--n3:#171717;--linea:#2a2a2a;--txt:#f4f4f4;--tenue:#a8a8a8}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--negro);color:var(--txt);font-family:'Sora',system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{background:var(--negro);color:var(--txt);font-family:'Sora',system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:76px}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-h1,h2{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.5px;line-height:1.02}
-h1{font-size:clamp(44px,8vw,92px)}
-h2{font-size:clamp(32px,5vw,54px)}
+img{max-width:100%;height:auto}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.5px;line-height:1.04}
+h1{font-size:clamp(38px,8.4vw,76px)}
+h2{font-size:clamp(28px,5vw,44px)}
 .rojo{color:var(--rojo2)}
-header{position:sticky;top:0;z-index:20;background:rgba(5,5,5,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.marca{display:flex;align-items:center;gap:10px;font-weight:800;font-style:italic;letter-spacing:4px;font-size:18px;text-decoration:none}
-.marca img{height:34px}
-.btn{display:inline-block;background:var(--rojo);color:#fff;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;font-size:15px;padding:16px 30px;border-radius:12px;border:0;cursor:pointer;text-decoration:none;box-shadow:0 0 40px rgba(225,6,0,.45);transition:transform .15s,box-shadow .15s,background .15s;font-family:inherit}
-.btn:hover{transform:translateY(-2px);background:var(--rojo2);box-shadow:0 0 60px rgba(225,6,0,.65)}
-.btn.peq{padding:10px 18px;font-size:13px;box-shadow:none}
-.btn:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.hero{position:relative;padding:84px 0 72px;overflow:hidden;background:radial-gradient(900px 480px at 85% -10%,rgba(225,6,0,.28),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(225,6,0,.12),transparent 60%)}
-.hg{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
-.foto{position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(225,6,0,.55);box-shadow:0 0 0 6px rgba(225,6,0,.08),0 30px 90px rgba(0,0,0,.7),0 0 80px rgba(225,6,0,.25)}
-.foto img{display:block;width:100%;height:auto}
-.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,5,5,.92));pointer-events:none}
-.foto figcaption{position:absolute;left:22px;bottom:18px;z-index:2;display:flex;flex-direction:column;font-size:13px;color:#ddd}
-.foto figcaption strong{font-family:"Anton";font-weight:400;font-size:28px;letter-spacing:1px;text-transform:uppercase;color:#fff}
-.vid{text-align:center}
-.vwrap{max-width:380px;margin:34px auto 0;border-radius:22px;overflow:hidden;border:1px solid rgba(225,6,0,.55);box-shadow:0 0 0 6px rgba(225,6,0,.08),0 30px 90px rgba(0,0,0,.7),0 0 70px rgba(225,6,0,.22);background:#000}
-.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
-.vtxt{max-width:680px;margin:34px auto 0;text-align:left}
-.vtxt p{color:#d6d6d6;font-size:17px;margin-bottom:16px}
-.vtxt .btn{margin-top:10px}
-.etiqueta{display:inline-block;border:1px solid var(--rojo);color:var(--rojo2);font-weight:800;font-size:12px;letter-spacing:3px;padding:7px 14px;border-radius:99px;margin-bottom:26px;text-transform:uppercase}
-.hero p.sub{font-size:clamp(17px,2.2vw,21px);color:#d6d6d6;max-width:640px;margin:26px 0 34px}
-.hero .acc{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+header{position:sticky;top:0;z-index:20;background:rgba(5,5,5,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:800;font-style:italic;letter-spacing:4px;font-size:17px;text-decoration:none}
+.marca img{height:32px;width:32px;border-radius:8px}
+.btn{display:inline-block;background:var(--rojo);color:#fff;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;font-size:15px;padding:16px 28px;border-radius:12px;border:0;cursor:pointer;text-decoration:none;text-align:center;box-shadow:0 0 36px rgba(225,6,0,.4);font-family:inherit;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:var(--rojo2)}
+.btn.peq{padding:10px 16px;font-size:12px;box-shadow:none}
+.btn.sec{background:transparent;border:2px solid var(--rojo);box-shadow:none}
+.btn.sec:hover{background:rgba(225,6,0,.15)}
+.btn.ter{background:transparent;border:1.5px solid #555;box-shadow:none;color:#e8e8e8}
+.btn.ter:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn.wa{background:#1fa855;box-shadow:0 0 36px rgba(31,168,85,.35)}
+.btn.wa:hover{background:#25c565}
+.btn:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero{padding:44px 0 56px;background:radial-gradient(800px 420px at 90% -10%,rgba(225,6,0,.28),transparent 60%),radial-gradient(500px 360px at 0% 100%,rgba(225,6,0,.12),transparent 60%)}
+.hg{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.etiqueta{display:inline-block;border:1px solid var(--rojo);color:var(--rojo2);font-weight:800;font-size:12px;letter-spacing:3px;padding:7px 14px;border-radius:99px;margin-bottom:20px;text-transform:uppercase}
+.sub{font-size:clamp(17px,2.2vw,20px);color:#d6d6d6;max-width:600px;margin:20px 0 28px}
+.acc{display:flex;flex-direction:column;gap:12px;max-width:420px}
 .nota{font-size:13px;color:var(--tenue)}
-section{padding:80px 0;border-top:1px solid var(--linea)}
-.kick{color:var(--rojo2);font-weight:800;letter-spacing:3px;font-size:12px;text-transform:uppercase;margin-bottom:14px}
-.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px;counter-reset:p}
-.paso{background:linear-gradient(180deg,var(--n3),var(--n2));border:1px solid var(--linea);border-radius:20px;padding:30px 26px;position:relative}
-.paso::before{counter-increment:p;content:counter(p);font-family:'Anton';font-size:22px;background:var(--rojo);width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:20px;box-shadow:0 0 28px rgba(225,6,0,.5)}
-.paso h3{font-size:20px;margin-bottom:8px}
-.paso p{color:var(--tenue);font-size:15px}
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
-.caja{border-radius:20px;padding:30px;border:1px solid var(--linea);background:var(--n2)}
-.caja.si{border-color:rgba(225,6,0,.55);background:linear-gradient(180deg,rgba(225,6,0,.1),var(--n2))}
-.caja h3{font-size:14px;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px;color:var(--rojo2)}
-.caja ul{list-style:none;display:grid;gap:12px}
-.caja li{padding-left:30px;position:relative;font-size:16px}
-.caja li::before{content:"✓";position:absolute;left:0;color:var(--rojo2);font-weight:800}
-.caja.no li::before{content:"✕";color:#777}
-.caja.no li{color:#cfcfcf}
-#reserva{background:radial-gradient(700px 400px at 50% 0%,rgba(225,6,0,.18),transparent 65%)}
-.panel{max-width:620px;margin:40px auto 0;background:var(--n3);border:1px solid var(--linea);border-radius:24px;padding:34px;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(225,6,0,.15)}
-.pg{display:flex;gap:8px;margin-bottom:26px}
-.pg span{flex:1;height:5px;border-radius:5px;background:var(--linea)}
-.pg span.on{background:var(--rojo);box-shadow:0 0 12px rgba(225,6,0,.7)}
-label{display:block;font-weight:600;font-size:14px;margin:18px 0 8px}
-input[type=text],input[type=email],input[type=tel]{width:100%;background:#0b0b0b;border:1.5px solid var(--linea);color:#fff;border-radius:12px;padding:15px 16px;font-size:16px;font-family:inherit}
-input:focus{border-color:var(--rojo);outline:none;box-shadow:0 0 0 4px rgba(225,6,0,.2)}
-label.chk{display:flex;gap:12px;align-items:flex-start;font-size:13px;font-weight:400;color:#cfcfcf;margin-top:20px;line-height:1.5}
+.foto{border-radius:22px;overflow:hidden;border:1px solid rgba(225,6,0,.55);box-shadow:0 0 0 6px rgba(225,6,0,.08),0 30px 80px rgba(0,0,0,.7),0 0 70px rgba(225,6,0,.22)}
+.foto img{display:block;width:100%}
+section{padding:60px 0;border-top:1px solid var(--linea)}
+.kick{color:var(--rojo2);font-weight:800;letter-spacing:3px;font-size:12px;text-transform:uppercase;margin-bottom:12px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.caja{background:linear-gradient(180deg,var(--n3),var(--n2));border:1px solid var(--linea);border-radius:18px;padding:24px}
+.caja h3{font-size:17px;margin-bottom:6px}
+.caja p{color:var(--tenue);font-size:15px}
+.guia{background:radial-gradient(700px 360px at 50% 0%,rgba(225,6,0,.16),transparent 65%)}
+.panel{max-width:560px;margin:26px auto 0;background:var(--n3);border:1px solid var(--linea);border-radius:22px;padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.55),0 0 0 1px rgba(225,6,0,.15)}
+.panel p.t{color:var(--tenue);font-size:15px;margin-bottom:16px}
+label.l{display:block;font-weight:600;font-size:14px;margin:0 0 8px}
+input[type=email]{width:100%;background:#0b0b0b;border:1.5px solid var(--linea);color:#fff;border-radius:12px;padding:15px 16px;font-size:16px;font-family:inherit}
+input[type=email]:focus{border-color:var(--rojo);outline:none;box-shadow:0 0 0 4px rgba(225,6,0,.2)}
+label.chk{display:flex;gap:12px;align-items:flex-start;font-size:13px;font-weight:400;color:#cfcfcf;margin-top:16px;line-height:1.5}
 .chk input{margin-top:3px;width:20px;height:20px;accent-color:var(--rojo);flex:none}
-.panel .btn{width:100%;margin-top:26px;text-align:center}
-.err{color:#ff6b63;font-size:13px;margin-top:8px;min-height:18px}
-.paso2,.paso3{display:none;text-align:center}
-.panel.ancho{max-width:900px}
-.ag-tit{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(22px,4vw,32px);letter-spacing:.5px;margin:0 0 8px}
-.ag-txt{color:var(--tenue);font-size:15px;margin:0 0 16px;line-height:1.5}
-.ag-txt a{color:#fff;text-decoration:underline;text-underline-offset:3px}
-.opcional{margin-top:28px;padding-top:22px;border-top:1px solid rgba(225,6,0,.28)}
-.okmsg{display:none;margin-top:12px;padding:12px 14px;border-radius:12px;border:1px solid rgba(80,200,120,.5);background:rgba(40,120,70,.15);color:#d8ffe6;font-size:14px}
-.okmsg:not([hidden]){display:block}
-.pg{display:none}
-.paso2 h3,.paso3 h3{font-family:'Anton';font-weight:400;font-size:34px;text-transform:uppercase;margin-bottom:12px}
-.paso2 p,.paso3 p{color:var(--tenue);margin-bottom:18px}
-.riesgo{max-width:620px;margin:28px auto 0;border:1px solid rgba(225,6,0,.6);background:rgba(225,6,0,.08);border-radius:12px;padding:14px 18px;font-size:13px;color:#e6e6e6;line-height:1.5}
-.prueba{display:none;margin:30px auto 0;max-width:620px;background:#2a1300;border:1px solid #ff9a3c;color:#ffc58a;border-radius:12px;padding:12px 16px;font-size:13px}
-details{border-bottom:1px solid var(--linea);padding:20px 0}
-summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.panel .btn{width:100%;margin-top:20px}
+.err{color:#ff6b63;font-size:13px;min-height:18px;margin-top:8px}
+.ok{display:none;text-align:center}
+.ok h3{font-family:'Anton';font-weight:400;font-size:30px;text-transform:uppercase;margin-bottom:10px}
+.ok p{color:#d6d6d6;margin-bottom:14px}
+.prueba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.prueba p{color:#d6d6d6;font-size:16px;margin-bottom:12px}
+.redes{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.redes a{border:1px solid var(--linea);border-radius:99px;padding:9px 16px;font-size:14px;font-weight:600;text-decoration:none;background:var(--n2)}
+.redes a:hover{border-color:var(--rojo)}
+.quien{display:grid;grid-template-columns:1fr 1.4fr;gap:36px;align-items:center}
+.quien figure{border-radius:20px;overflow:hidden;border:1px solid rgba(225,6,0,.45)}
+.quien figure img{display:block;width:100%}
+.quien p{color:#d6d6d6;margin-bottom:14px}
+.firma{font-family:'Caveat','Brush Script MT',cursive;font-size:30px;color:var(--rojo2)}
+.vwrap{max-width:300px;margin:18px 0 0;border-radius:18px;overflow:hidden;border:1px solid rgba(225,6,0,.45);background:#000}
+.vwrap video{display:block;width:100%;aspect-ratio:9/16;background:#000}
+.llamada{text-align:center}
+.llamada p.t{color:#d6d6d6;max-width:560px;margin:14px auto 22px}
+.llamada .btn{max-width:420px;width:100%}
+.agenda{display:none;margin-top:28px;background:#fff;border-radius:16px;overflow:hidden}
+.agenda iframe{display:block;width:100%;height:700px;border:0}
+.agenda .alt{background:#111;color:#ddd;font-size:13px;padding:10px;text-align:center}
+.agenda .alt a{color:#fff}
+details{border-bottom:1px solid var(--linea);padding:18px 0}
+summary{cursor:pointer;font-weight:800;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
 summary::after{content:"+";color:var(--rojo2);font-size:26px;line-height:1}
 details[open] summary::after{content:"–"}
-details p{color:var(--tenue);margin-top:12px;max-width:760px}
-footer{border-top:1px solid var(--linea);padding:46px 0 60px;color:var(--tenue);font-size:13px}
-footer .aviso{border:1px solid var(--linea);border-radius:14px;padding:18px 20px;margin-bottom:24px;color:#cfcfcf;background:var(--n2)}
-footer a{color:#fff}
-@media(max-width:820px){.hg{grid-template-columns:1fr;gap:34px}.foto{max-width:420px}.pasos,.dos{grid-template-columns:1fr}.hero{padding:56px 0 52px}section{padding:56px 0}.panel{padding:24px 20px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-
-/* ===== CAPA 3D / CADENA DE BLOQUES ===== */
-#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-header,main,footer{position:relative;z-index:1}
-header{z-index:30;position:sticky;background:rgba(5,5,5,.62);border-bottom:1px solid rgba(225,6,0,.35)}
-#prog{position:fixed;left:0;top:0;height:3px;width:100%;z-index:60;transform-origin:0 50%;transform:scaleX(0);background:repeating-linear-gradient(90deg,#ff2a1f 0 16px,transparent 16px 21px);filter:drop-shadow(0 0 6px #ff2a1f);pointer-events:none}
-.glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(circle,rgba(225,6,0,.14),transparent 62%);pointer-events:none;z-index:0}
-.rojo{text-shadow:0 0 28px rgba(255,42,31,.55),0 0 70px rgba(225,6,0,.35)}
-h1 .rojo,h2 .rojo{background:linear-gradient(100deg,#ff2a1f 20%,#ff9a80 50%,#ff2a1f 80%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:brillo 5s linear infinite;text-shadow:none;filter:drop-shadow(0 0 18px rgba(225,6,0,.55))}
-h1{text-shadow:0 4px 0 rgba(120,0,0,.35),0 14px 40px rgba(0,0,0,.8)}
-@keyframes brillo{to{background-position:-220% 0}}
-.btn{position:relative;overflow:hidden;background:linear-gradient(180deg,#ff2a1f,#c20500);border:1px solid rgba(255,140,120,.5);box-shadow:0 10px 0 -2px #7a0300,0 18px 50px rgba(225,6,0,.55),inset 0 1px 0 rgba(255,255,255,.35)}
-.btn::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:barrido 3.6s ease-in-out infinite}
-@keyframes barrido{0%,55%{left:-70%}100%{left:130%}}
-.btn:hover{transform:translateY(-3px) scale(1.02)}
-.btn:active{transform:translateY(5px);box-shadow:0 3px 0 -2px #7a0300,0 10px 30px rgba(225,6,0,.5)}
-.btn.peq{box-shadow:0 0 24px rgba(225,6,0,.5)}
-.hero{background:transparent}
-.hero::before{content:"";position:absolute;left:-10%;right:-10%;bottom:-2px;height:50%;background:repeating-linear-gradient(90deg,rgba(225,6,0,.32) 0 1px,transparent 1px 70px),repeating-linear-gradient(0deg,rgba(225,6,0,.32) 0 1px,transparent 1px 56px);transform:perspective(520px) rotateX(64deg);transform-origin:50% 100%;-webkit-mask-image:linear-gradient(to top,#000 5%,transparent 85%);mask-image:linear-gradient(to top,#000 5%,transparent 85%);animation:suelo 2.4s linear infinite;pointer-events:none}
-@keyframes suelo{to{background-position:0 56px,0 56px}}
-.hg{position:relative;z-index:1}
-.ht{position:relative}
-.ht::before{content:"";position:absolute;inset:-60px -90px -60px -120px;background:radial-gradient(closest-side,rgba(0,0,0,.82),rgba(0,0,0,.55) 60%,transparent);z-index:-1;pointer-events:none}
-.foto{transform-style:preserve-3d;transition:transform .12s ease-out;will-change:transform;background:#000}
-.foto::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);mix-blend-mode:screen}
-.esq{position:absolute;width:34px;height:34px;z-index:3;border:2px solid var(--rojo2);filter:drop-shadow(0 0 8px rgba(255,42,31,.9));pointer-events:none}
-.esq.a{left:14px;top:14px;border-right:0;border-bottom:0}.esq.b{right:14px;top:14px;border-left:0;border-bottom:0}
-.esq.c{left:14px;bottom:14px;border-right:0;border-top:0}.esq.d{right:14px;bottom:14px;border-left:0;border-top:0}
-.foto .scan{position:absolute;left:0;right:0;height:90px;z-index:2;background:linear-gradient(rgba(255,42,31,0),rgba(255,42,31,.22),rgba(255,42,31,0));animation:escaneo 5.5s ease-in-out infinite;pointer-events:none}
-@keyframes escaneo{0%{top:-90px}100%{top:100%}}
-.foto figcaption{z-index:3}
-.hud{position:absolute;z-index:3;font:600 10.5px/1 ui-monospace,Consolas,monospace;letter-spacing:2px;color:#ff8a6b;text-transform:uppercase;pointer-events:none;text-shadow:0 0 8px rgba(255,42,31,.8)}
-.hud.t{left:58px;top:24px}.hud.t i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ff2a1f;margin-right:8px;box-shadow:0 0 10px #ff2a1f;animation:late 1.4s ease-in-out infinite}
-.hud.h{right:58px;bottom:26px;letter-spacing:1px;opacity:.85}
-@keyframes late{50%{opacity:.25}}
-.paso,.caja{background:linear-gradient(145deg,rgba(40,40,40,.55),rgba(12,12,12,.72));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);box-shadow:0 20px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);transition:transform .15s ease-out,box-shadow .3s,border-color .3s}
-.paso:hover,.caja:hover{border-color:rgba(225,6,0,.7);box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 50px rgba(225,6,0,.25),inset 0 1px 0 rgba(255,255,255,.12)}
-.caja.si{background:linear-gradient(145deg,rgba(225,6,0,.16),rgba(12,12,12,.75))}
-/* números de paso como bloques 3D */
-.paso::before{border-radius:9px;width:48px;height:48px;background:linear-gradient(145deg,#ff6a52,#e10600 50%,#8a0400);transform:perspective(300px) rotateX(16deg) rotateY(-22deg);box-shadow:5px 6px 0 #6a0200,7px 8px 0 #3a0100,0 14px 30px rgba(225,6,0,.55),inset 0 2px 0 rgba(255,255,255,.4);text-shadow:0 2px 0 rgba(0,0,0,.35)}
-.pasos{position:relative}
-.pasos::before{content:"";position:absolute;left:8%;right:8%;top:68px;height:2px;background:repeating-linear-gradient(90deg,rgba(255,42,31,.7) 0 10px,transparent 10px 16px);filter:drop-shadow(0 0 6px #ff2a1f);z-index:-1}
-.panel{background:linear-gradient(145deg,rgba(32,32,32,.82),rgba(10,10,10,.92));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(225,6,0,.45);box-shadow:0 40px 100px rgba(0,0,0,.7),0 0 70px rgba(225,6,0,.22),inset 0 1px 0 rgba(255,255,255,.1)}
-.vwrap{position:relative;transition:transform .15s ease-out}
-.etiqueta{display:inline-flex;align-items:stretch;padding:0;border:0;border-radius:0;background:none;margin-bottom:30px;font-size:11.5px;letter-spacing:2.6px;white-space:nowrap;filter:drop-shadow(0 0 16px rgba(225,6,0,.35));text-shadow:none}
-.etiqueta>span{display:flex;align-items:center;height:36px}
-.etiqueta .eb{width:54px;justify-content:center;gap:4px;background:linear-gradient(180deg,#ff3a2c,#a00400);clip-path:polygon(11px 0,100% 0,100% 100%,0 100%,0 11px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
-.etiqueta .eb i{width:8px;height:8px;border-radius:2px;background:#fff;box-shadow:0 0 6px #fff;animation:bit 1.8s ease-in-out infinite}
-.etiqueta .eb i:nth-child(2){animation-delay:.3s}.etiqueta .eb i:nth-child(3){animation-delay:.6s}
-@keyframes bit{0%,100%{opacity:.35;transform:translateY(0)}40%{opacity:1;transform:translateY(-3px)}}
-.etiqueta .e1{padding:0 16px;color:#f4f4f4;font-weight:700;background:linear-gradient(180deg,rgba(46,46,46,.9),rgba(14,14,14,.92));border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,42,31,.55)}
-.etiqueta .e2{position:relative;overflow:hidden;padding:0 20px 0 16px;color:#fff;font-weight:800;background:linear-gradient(180deg,rgba(225,6,0,.35),rgba(120,0,0,.35));border-top:1px solid rgba(255,90,70,.8);border-bottom:1px solid rgba(255,42,31,.8);clip-path:polygon(0 0,100% 0,100% calc(100% - 11px),calc(100% - 11px) 100%,0 100%);text-shadow:0 0 10px #ff2a1f}
-.etiqueta .e2::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:barrido 4.2s ease-in-out infinite}
-@media(max-width:820px){.etiqueta{font-size:9.6px;letter-spacing:1.6px}.etiqueta>span{height:32px}.etiqueta .eb{width:40px;gap:3px}.etiqueta .eb i{width:6px;height:6px}.etiqueta .e1{padding:0 10px}.etiqueta .e2{padding:0 14px 0 10px}}
-.kick{text-shadow:0 0 14px rgba(255,42,31,.7)}
-.kick::before{content:"";display:inline-block;width:34px;height:8px;margin-right:12px;vertical-align:1px;background:repeating-linear-gradient(90deg,var(--rojo2) 0 8px,transparent 8px 13px);filter:drop-shadow(0 0 5px #ff2a1f)}
-section{position:relative;border-top:1px solid rgba(225,6,0,.18)}
-section::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:linear-gradient(90deg,transparent,#ff6a55,transparent) no-repeat;background-size:260px 1px;animation:viaje 7s linear infinite;pointer-events:none}
-@keyframes viaje{0%{background-position:-40% 0}100%{background-position:140% 0}}
-details{border-bottom:1px solid rgba(225,6,0,.2)}
-.js .rv{opacity:0;transform:perspective(900px) translateY(40px) rotateX(14deg) scale(.97);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
-.js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}.btn::after,.etiqueta .e2::after,.etiqueta .eb i,.hero::before,.foto .scan,h1 .rojo,h2 .rojo,section::before,.hud.t i{animation:none}#fx,.glow,#prog{display:none}}
-@media(max-width:820px){.hero::before{height:34%}.glow{display:none}#fx{opacity:.5}.pasos::before{display:none}.hud.t{left:54px;top:22px}.hud.h{display:none}}
-
-/* ===== v7 ===== */
-/* intro de cine */
-#intro{display:none}
-.intro #intro{display:flex;position:fixed;inset:0;z-index:200;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#1a0201,#030303 60%);animation:introOut .55s cubic-bezier(.6,0,.4,1) 1.6s forwards;cursor:pointer}
-#intro::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(225,6,0,.12) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(225,6,0,.12) 0 1px,transparent 1px 64px);-webkit-mask-image:radial-gradient(circle,#000,transparent 70%);mask-image:radial-gradient(circle,#000,transparent 70%)}
-#intro::after{content:"";position:absolute;inset:0;background:#fff;opacity:0;animation:flash .45s ease-out 1.02s}
-@keyframes flash{0%{opacity:0}25%{opacity:.55}100%{opacity:0}}
-@keyframes introOut{to{opacity:0;transform:scale(1.18);visibility:hidden}}
-.ic{position:relative;display:flex;flex-direction:column;align-items:center;gap:30px;perspective:900px}
-.cubo3{--c:110px;width:var(--c);height:var(--c);position:relative;transform-style:preserve-3d;animation:cgira 1.25s cubic-bezier(.2,.8,.2,1) both}
-.cubo3 i{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:2px solid #ff2a1f;background:linear-gradient(145deg,rgba(90,4,2,.92),rgba(14,0,0,.95));box-shadow:inset 0 0 26px rgba(255,42,31,.55),0 0 22px rgba(255,42,31,.35);transform:var(--t);animation:cara .62s cubic-bezier(.2,.8,.2,1) both;font:400 calc(var(--c)*.5)/1 Anton,sans-serif;color:#fff;font-style:normal;text-shadow:0 0 18px #ff2a1f}
-.cubo3 i img{width:72%;height:auto}
-.cubo3 .f1{--t:translateZ(calc(var(--c)/2))}.cubo3 .f2{--t:rotateY(90deg) translateZ(calc(var(--c)/2));animation-delay:.05s}
-.cubo3 .f3{--t:rotateY(180deg) translateZ(calc(var(--c)/2));animation-delay:.1s}.cubo3 .f4{--t:rotateY(-90deg) translateZ(calc(var(--c)/2));animation-delay:.15s}
-.cubo3 .f5{--t:rotateX(90deg) translateZ(calc(var(--c)/2));animation-delay:.2s}.cubo3 .f6{--t:rotateX(-90deg) translateZ(calc(var(--c)/2));animation-delay:.25s}
-@keyframes cara{from{transform:var(--t) translateZ(280px);opacity:0}to{transform:var(--t);opacity:1}}
-@keyframes cgira{0%{transform:rotateX(-38deg) rotateY(-230deg) scale(.6)}70%{transform:rotateX(-14deg) rotateY(-18deg) scale(1.04)}100%{transform:rotateX(0) rotateY(0) scale(1)}}
-.onda{position:absolute;left:50%;top:55px;width:110px;height:110px;margin:-55px 0 0 -55px;border:2px solid #ff2a1f;border-radius:50%;opacity:0;animation:onda .9s ease-out 1s;pointer-events:none;box-shadow:0 0 30px #ff2a1f}
-@keyframes onda{0%{opacity:1;transform:scale(.6)}100%{opacity:0;transform:scale(9)}}
-.iw{font-weight:800;font-style:italic;font-size:30px;color:#fff;letter-spacing:.45em;margin-right:-.45em;animation:iw .7s ease-out .85s both;text-shadow:0 0 24px rgba(255,42,31,.8)}
-@keyframes iw{from{opacity:0;letter-spacing:1.2em;filter:blur(10px)}to{opacity:1;letter-spacing:.45em;filter:none}}
-.ig{font:600 11px/1 ui-monospace,Consolas,monospace;letter-spacing:3px;color:#ff8a6b;text-transform:uppercase;animation:iw .6s ease-out 1.05s both}
-/* entrada del hero */
-.js .ht>*,.js .hero .foto{animation:entra .9s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--b,.1s) + var(--i,0)*.13s)}
-.intro{--b:1.55s}
-.js .ht>:nth-child(2){--i:1;animation-name:decode;animation-duration:1.1s}.js .ht>:nth-child(3){--i:3}.js .ht>:nth-child(4){--i:4}.js .hero .foto{--i:2;animation-name:fotoin;animation-duration:1.2s}
-@keyframes entra{from{opacity:0;transform:translateY(26px)}}
-@keyframes decode{0%{opacity:0;letter-spacing:.32em;filter:blur(16px);transform:translateY(18px)}60%{opacity:1}100%{opacity:1;filter:blur(0);transform:none}}
-@keyframes fotoin{0%{opacity:0;transform:perspective(900px) rotateY(-28deg) translateX(60px) scale(.9);filter:brightness(2.2) saturate(0)}100%{opacity:1}}
-/* agenda integrada */
-.panel{transition:max-width .5s cubic-bezier(.2,.8,.2,1),transform .15s ease-out,box-shadow .3s}
-.panel.ancho{max-width:900px}
-.agenda{position:relative;margin:8px 0 0;border-radius:16px;overflow:hidden;background:#fff;border:1px solid rgba(225,6,0,.6);box-shadow:0 0 0 5px rgba(225,6,0,.08),0 0 50px rgba(225,6,0,.25)}
-.agenda iframe{position:relative;display:block;width:100%;height:660px;border:0}
-.cargando{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:12px;color:#555;font-size:14px}
-.cargando i{width:16px;height:16px;border:3px solid #e10600;border-right-color:transparent;border-radius:50%;animation:gira .8s linear infinite}
-@keyframes gira{to{transform:rotate(360deg)}}
-#sigue{margin-top:18px}
-.conf{position:relative;height:150px;display:flex;align-items:center;justify-content:center;perspective:700px;margin-bottom:6px}
-.conf .cubo3{--c:84px}.conf .onda{top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;animation-delay:.9s}
-.conf .cubo3 i{animation-duration:.55s}
-.paso3 .ig{display:block;margin:4px 0 14px;animation-delay:1s}
-/* quién soy */
-.qs{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
-.qfoto{position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(225,6,0,.55);box-shadow:0 0 0 6px rgba(225,6,0,.08),0 30px 90px rgba(0,0,0,.7),0 0 80px rgba(225,6,0,.25);background:#000}
-.qfoto img{display:block;width:100%;height:auto}
-.qfoto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(5,5,5,.75));pointer-events:none}
-.qtxt p{color:#d6d6d6;font-size:17px;margin-top:18px}
-.datos{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.datos li{font-size:12.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:9px 14px;border:1px solid rgba(255,42,31,.55);background:rgba(225,6,0,.1);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
-.firma{font-family:Caveat,cursive;font-size:44px;color:#ff5a45;margin-top:22px;transform:rotate(-4deg);transform-origin:left;text-shadow:0 0 18px rgba(255,42,31,.5)}
-/* esquema TORTUGA */
-.intro-t{color:var(--tenue);margin-top:14px}
-.flujo{display:grid;grid-template-columns:1fr 46px 1fr 46px 1fr 46px 1fr;align-items:stretch;margin-top:48px}
-.nodo{position:relative;padding:26px 20px 20px;border-radius:18px;background:linear-gradient(145deg,rgba(40,40,40,.6),rgba(12,12,12,.78));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.09);box-shadow:0 20px 60px rgba(0,0,0,.55);display:flex;flex-direction:column;transition:transform .15s ease-out,border-color .3s,box-shadow .3s}
-.nodo:hover{border-color:rgba(225,6,0,.7);box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 50px rgba(225,6,0,.25)}
-.nb{width:46px;height:46px;border-radius:9px;display:flex;align-items:center;justify-content:center;font:400 20px Anton,sans-serif;background:linear-gradient(145deg,#ff6a52,#e10600 50%,#8a0400);transform:perspective(300px) rotateX(16deg) rotateY(-22deg);box-shadow:5px 6px 0 #6a0200,7px 8px 0 #3a0100,0 14px 30px rgba(225,6,0,.55),inset 0 2px 0 rgba(255,255,255,.4);margin-bottom:18px}
-.nodo h3{font-size:18px;margin-bottom:8px}
-.nodo p{color:var(--tenue);font-size:14.5px;flex:1}
-.rz{margin-top:16px;padding:10px 12px;border-left:3px solid #ff2a1f;background:rgba(225,6,0,.12);font-size:12.5px;color:#f0d0cc;line-height:1.45;border-radius:0 8px 8px 0}
-.rz b{display:block;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:#ff6a55;margin-bottom:3px}
-.enlace{position:relative;align-self:center;height:2px;margin:0 4px;background:repeating-linear-gradient(90deg,rgba(255,42,31,.85) 0 8px,transparent 8px 13px);filter:drop-shadow(0 0 6px #ff2a1f)}
-.enlace i{position:absolute;top:-4px;left:0;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 12px #ff2a1f,0 0 4px #fff;animation:dato 1.8s linear infinite}
-@keyframes dato{from{left:-4px;opacity:0}15%{opacity:1}85%{opacity:1}to{left:calc(100% - 6px);opacity:0}}
-.bucle{grid-column:5/8;grid-row:2;position:relative;height:46px;margin:0 12%;border:2px dashed rgba(255,42,31,.75);border-top:0;border-radius:0 0 40px 40px;display:flex;align-items:flex-end;justify-content:center}
-.bucle span{transform:translateY(50%);background:var(--negro);padding:2px 12px;font:700 11px/1.4 ui-monospace,Consolas,monospace;letter-spacing:2px;text-transform:uppercase;color:#ff8a6b}
-.bucle::before{content:"";position:absolute;left:-7px;top:-6px;border:6px solid transparent;border-bottom:9px solid #ff2a1f;transform:translateY(-4px)}
-/* reproductor propio */
-.vwrap video{cursor:pointer}
-.vplay{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;border:0;cursor:pointer;color:#fff;font:700 13px/1 Sora,sans-serif;letter-spacing:2px;text-transform:uppercase;background:radial-gradient(circle at 50% 45%,rgba(0,0,0,.05),rgba(0,0,0,.55));transition:opacity .35s}
-.vp-btn{position:relative;width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#ff7a62,#e10600 55%,#7a0300);box-shadow:0 10px 0 -2px #5a0200,0 0 0 8px rgba(225,6,0,.18),0 0 60px rgba(225,6,0,.75),inset 0 3px 6px rgba(255,255,255,.4);transition:transform .2s}
-.vp-btn svg{width:40px;height:40px;fill:#fff;margin-left:5px;filter:drop-shadow(0 2px 2px rgba(0,0,0,.4))}
-.vp-btn::before,.vp-btn::after{content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid rgba(255,42,31,.8);animation:pulso 2s ease-out infinite}
-.vp-btn::after{animation-delay:1s}
-@keyframes pulso{from{transform:scale(1);opacity:.9}to{transform:scale(1.7);opacity:0}}
-.vplay:hover .vp-btn{transform:scale(1.08)}
-.vp-txt{padding:8px 14px;background:rgba(0,0,0,.55);border:1px solid rgba(255,42,31,.5);border-radius:99px;backdrop-filter:blur(6px)}
-.vwrap.on .vplay{opacity:0;pointer-events:none}
-.vbar{position:absolute;left:12px;right:12px;bottom:12px;z-index:5;display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:14px;background:rgba(8,8,8,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,42,31,.35);opacity:0;pointer-events:none;transition:opacity .3s}
-.vwrap.on .vbar{opacity:1;pointer-events:auto}
-.vwrap.on.jugando:not(:hover) .vbar{opacity:0}
-.vbar button{flex:none;width:32px;height:32px;border:0;border-radius:8px;background:transparent;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.vbar button:hover{background:rgba(225,6,0,.35)}
-.vbar svg{width:18px;height:18px;fill:#fff}
-.vprog{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.18);cursor:pointer;position:relative}
-.vprog i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:6px;background:linear-gradient(90deg,#e10600,#ff6a55);box-shadow:0 0 10px #ff2a1f}
-.vtime{font:600 11px ui-monospace,Consolas,monospace;color:#ddd;min-width:34px}
-.vwrap:fullscreen{max-width:none;border-radius:0;display:flex;align-items:center;justify-content:center}
-.vwrap:fullscreen video{height:100%;width:auto;max-width:100%}
-/* botón fijo en móvil */
-.fijo{display:none}
-@media(max-width:820px){
- .fijo{display:block;position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:50;text-align:center;transform:translateY(160%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
- .fijo.ver{transform:none}
- footer{padding-bottom:120px}
- header .btn.peq{white-space:nowrap;font-size:11.5px;padding:9px 13px;letter-spacing:1px}
- .marca{font-size:16px;letter-spacing:3px}
- .qs{grid-template-columns:1fr;gap:30px}.qfoto{max-width:380px}
- .flujo{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto}
- .enlace{width:2px;height:40px;margin:4px auto;background:repeating-linear-gradient(180deg,rgba(255,42,31,.85) 0 8px,transparent 8px 13px)}
- .enlace i{left:-4px;animation-name:datov}
- .bucle{grid-column:1;grid-row:auto;height:auto;margin:16px auto 0;border:0;border-radius:0}
- .bucle span{transform:none}.bucle::before{display:none}
- .agenda iframe{height:720px}
- .panel.ancho{padding:20px 12px}
+summary::-webkit-details-marker{display:none}
+details p{color:#d6d6d6;margin-top:10px;font-size:15px}
+.riesgo{border:1px solid rgba(225,6,0,.6);background:rgba(225,6,0,.08);border-radius:12px;padding:14px 18px;font-size:13px;color:#e6e6e6;line-height:1.5;margin-bottom:18px}
+footer{padding:36px 0;border-top:1px solid var(--linea);color:var(--tenue);font-size:12.5px;line-height:1.6}
+footer p{margin-bottom:10px}
+footer b{color:#ddd}
+#fijo{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(5,5,5,.94);border-top:1px solid var(--linea);display:none}
+#fijo .btn{display:block;width:100%;padding:14px}
+@media (max-width:760px){
+  .hg,.quien,.prueba{grid-template-columns:1fr}
+  .tres{grid-template-columns:1fr}
+  section{padding:46px 0}
+  .hero{padding:30px 0 40px}
+  .foto{max-width:230px;margin:0 auto}
+  .quien figure{max-width:260px}
+  #fijo.ver{display:block}
 }
-@keyframes datov{from{top:-4px;opacity:0}15%{opacity:1}85%{opacity:1}to{top:calc(100% - 6px);opacity:0}}
-@media (prefers-reduced-motion:reduce){.js .ht>*,.js .hero .foto,.cubo3,.cubo3 i,.onda,.vp-btn::before,.vp-btn::after,.enlace i,.cargando i{animation:none}}
+@media (min-width:761px){body{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
-<script>(function(){var d=document.documentElement;d.classList.add('js');if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;var v=null;try{v=sessionStorage.getItem('alexus_intro');sessionStorage.setItem('alexus_intro','1')}catch(e){}if(!v)d.classList.add('intro')})();</script>
 <script>
 window.goatcounter={path:function(p){
   var path=(location.pathname||'/').replace(/\/index\.html$/,'/')||'/';
@@ -286,159 +121,127 @@ window.goatcounter={path:function(p){
 <script data-goatcounter="https://alexuscripto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-<div id="intro" aria-hidden="true"><div class="ic"><div class="cubo3"><i class="f1"><img src="logo.png" alt=""></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div><div class="onda"></div><div class="iw">ALEXUS</div><div class="ig">Bloque génesis · educación financiera</div></div></div>
-<canvas id="fx" aria-hidden="true"></canvas><div class="glow" id="glow" aria-hidden="true"></div><div id="prog" aria-hidden="true"></div>
 <header><div class="wrap">
-  <a class="marca" href="#"><img src="logo.png" alt="">ALEXUS</a>
-  <a class="btn peq" href="#reserva" data-evento="reservar">Reservar llamada</a>
+  <a class="marca" href="#"><img src="icono-192.png" alt="" width="32" height="32">ALEXUS</a>
+  <a class="btn peq" href="#guia" data-cta="cabecera">Empieza gratis</a>
 </div></header>
 
 <main>
-<div class="hero"><div class="wrap hg"><div class="ht">
-  <span class="etiqueta"><span class="eb" aria-hidden="true"><i></i><i></i><i></i></span><span class="e1">Educación financiera</span><span class="e2">Sin humo</span></span>
-  <h1>Deja de depender <span class="rojo">solo de tu sueldo</span></h1>
-  <p class="sub">En TORTUGA aprendemos a aprovechar el efecto del interés compuesto invirtiendo USDT en la blockchain, con sus riesgos a la vista. Reserva una llamada gratuita y te explico cómo funciona.</p>
+<div class="hero"><div class="wrap hg"><div>
+  <span class="etiqueta">Educación financiera · Sin humo</span>
+  <h1>Entiende tu dinero <span class="rojo">antes de que otros decidan por ti</span></h1>
+  <p class="sub">Te explico cómo funcionan el dinero, la blockchain y el interés compuesto, con sus riesgos a la vista. En español y sin promesas de rentabilidad.</p>
   <div class="acc">
-    <a class="btn" href="#reserva" data-evento="reservar">Quiero reservar mi llamada</a>
-    <span class="nota">Llamada gratuita · sin promesas de rentabilidad</span>
+    <a class="btn wa" id="b-wa" href="#" data-cta="whatsapp" style="display:none" target="_blank" rel="noopener">Unirme gratis al grupo de WhatsApp</a>
+    <a class="btn" id="b-guia" href="#guia" data-cta="guia-hero">Quiero la guía gratis</a>
+    <a class="btn ter" href="#llamada" data-cta="llamada-hero">Prefiero hablar contigo</a>
+    <span class="nota">Gratis · Sin compromiso · No es asesoramiento financiero</span>
   </div>
 </div>
-<figure class="foto tilt"><span class="esq a"></span><span class="esq b"></span><span class="esq c"></span><span class="esq d"></span><span class="scan"></span><span class="hud t" aria-hidden="true"><i></i>Red descentralizada</span><span class="hud h" id="hash" aria-hidden="true">0x7f3a9c21e04b</span><img src="alexus_verde.jpg" alt="Alejandro, fundador de ALEXUS" width="900" height="1116"><figcaption><strong>Alejandro</strong><span>ALEXUS · Comunidad TORTUGA</span></figcaption></figure>
+<figure class="foto"><img src="alexus_verde.jpg" alt="Alejandro Santana, fundador de ALEXUS" width="900" height="1116" fetchpriority="high"></figure>
 </div></div>
 
-<section id="video"><div class="wrap vid">
-  <div class="kick">Míralo en 30 segundos</div>
-  <h2 class="rv">Qué hacemos <span class="rojo">y por qué</span></h2>
-  <div class="vwrap tilt" id="vw"><span class="esq a"></span><span class="esq b"></span><span class="esq c"></span><span class="esq d"></span><video id="vid" playsinline preload="metadata" poster="poster.jpg" aria-label="Alejandro explica qué hacemos en TORTUGA"><source src="video_landing_v2.mp4" type="video/mp4"></video><button class="vplay" id="vplay" type="button" aria-label="Reproducir el vídeo"><span class="vp-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span class="vp-txt">Ver vídeo · 30 s</span></button><div class="vbar" id="vbar"><button type="button" id="vpp" aria-label="Pausar"></button><div class="vprog" id="vprog" role="slider" aria-label="Progreso del vídeo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i id="vfill"></i></div><span class="vtime" id="vtime">0:00</span><button type="button" id="vmute" aria-label="Silenciar"></button><button type="button" id="vfs" aria-label="Pantalla completa"></button></div></div>
-  <p class="nota" style="margin-top:12px">Vídeo creado con IA a partir de mi imagen y mi guion.</p>
-  <div class="rv vtxt">
-    <p>Trabajas todo el mes y el día 30 tu cuenta sigue igual. A menudo el problema no es cuánto ganas, sino que nadie te explicó cómo funciona el dinero.</p>
-    <p>En <strong>TORTUGA</strong> aprendemos a construir sistemas paso a paso para que tu dinero trabaje: invertimos USDT en la blockchain, a través de un exchange descentralizado, y aprovechamos el efecto del interés compuesto. Sin trading ni señales.</p>
-    <p>Eso sí, <strong>sin promesas</strong>: el rendimiento no está garantizado y toda inversión tiene riesgo. Por eso primero hablamos, te lo explico con calma y decides tú.</p>
-    <a class="btn" href="#reserva" data-evento="reservar">Reservar mi llamada gratuita</a>
+<section id="dentro"><div class="wrap">
+  <div class="kick">Qué encuentras aquí</div>
+  <h2>Aprender sin humo, <span class="rojo">con los riesgos delante</span></h2>
+  <div class="tres">
+    <div class="caja"><h3>Lecciones cortas</h3><p>Conceptos de dinero y cripto explicados paso a paso, sin jerga y en español.</p></div>
+    <div class="caja"><h3>Riesgos sin maquillar</h3><p>Antes de hablar de ventajas, lo que puede salir mal. Tú decides.</p></div>
+    <div class="caja"><h3>Cero trading, cero señales</h3><p>No te digo qué comprar ni cuándo. Te enseño cómo funciona.</p></div>
   </div>
 </div></section>
 
-<section id="quien"><div class="wrap qs">
-  <figure class="qfoto tilt rv"><span class="esq a"></span><span class="esq b"></span><span class="esq c"></span><span class="esq d"></span><img src="quien.jpg" alt="Alejandro Santana, fundador de ALEXUS" width="720" height="900" loading="lazy"></figure>
-  <div class="qtxt rv">
-    <div class="kick">Quién soy</div>
-    <h2>Soy Alejandro. <span class="rojo">Y esto va sin humo.</span></h2>
-    <p>Soy de Las Palmas de Gran Canaria. Creé ALEXUS y la comunidad TORTUGA para explicar de forma sencilla cómo funciona el interés compuesto con USDT en la blockchain, con números que puedes comprobar.</p>
-    <p>No soy asesor financiero y no te voy a decir qué hacer con tu dinero. Te enseño cómo funciona, te cuento los riesgos sin maquillarlos y decides tú.</p>
-    <ul class="datos"><li>Las Palmas de G.C.</li><li>Comunidad TORTUGA</li><li>Cero trading · cero señales</li></ul>
-    <div class="firma">Alejandro Santana</div>
-  </div>
-</div></section>
-
-<section id="reserva"><div class="wrap">
+<section id="guia" class="guia"><div class="wrap">
   <div style="text-align:center">
-    <div class="kick">Empieza aquí</div>
-    <h2 class="rv">Reserva tu llamada <span class="rojo">gratuita</span></h2>
+    <div class="kick">Guía gratuita</div>
+    <h2 id="guia-titulo">5 riesgos de DeFi <span class="rojo">que el banco no te cuenta</span></h2>
   </div>
-  <div class="rv riesgo"><strong>Riesgos a tener en cuenta:</strong> el rendimiento no está garantizado y puede variar o ser cero; los contratos inteligentes pueden tener fallos o ser atacados; una stablecoin puede perder su paridad con el dólar; las criptomonedas no están cubiertas por ningún fondo de garantía y puedes perder todo lo invertido. Invierte solo dinero que no necesites.</div>
-  <div class="prueba" id="prueba"><strong>MODO PRUEBA:</strong> aún no hay destino configurado para el formulario ni el calendario (ver <code>CONFIG</code> al final del archivo). Lo que escribas aquí no se guarda ni se envía.</div>
-  <div class="panel tilt rv ancho" id="panel">
-    <h3 class="ag-tit">Elige el día y la hora</h3>
-    <p class="ag-txt">Reserva aquí mismo. Cuando confirmes el hueco, Google te enviará la confirmación por correo. Si no se ve la agenda, <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP" id="cal" target="_blank" rel="noopener">ábrela en otra pestaña</a>.</p>
-    <div class="agenda"><div class="cargando"><i></i>Cargando agenda…</div><iframe id="calf" title="Agenda para elegir el día y la hora de la llamada" src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP?gv=true" onload="if(this.src)this.previousElementSibling.style.display='none'"></iframe></div>
-
-    <div class="opcional">
-      <h3 class="ag-tit">Opcional: déjame tus datos</h3>
-      <p class="ag-txt">No hace falta para reservar. Si quieres, los dejo por si hay que recontactarte.</p>
-      <form id="form" novalidate>
-        <label for="nombre" style="margin-top:0">Nombre</label>
-        <input id="nombre" name="nombre" type="text" autocomplete="given-name" required>
-        <label for="email">Email</label>
-        <input id="email" name="email" type="email" autocomplete="email" required>
-        <label for="tel">Teléfono (con prefijo)</label>
-        <input id="tel" name="telefono" type="tel" autocomplete="tel" placeholder="+34 …" required>
-        <label class="chk"><input type="checkbox" id="ok"><span>He leído la <a href="#privacidad">política de privacidad</a> y acepto que me contactéis por email, teléfono o WhatsApp para organizar mi llamada.</span></label>
-        <label class="chk"><input type="checkbox" id="ok2"><span>(Opcional) Quiero recibir contenido educativo de ALEXUS. Puedo darme de baja cuando quiera.</span></label>
-        <div class="err" id="err" role="alert"></div>
-        <div class="okmsg" id="okmsg" hidden>Datos enviados. Si también reservas en la agenda, la confirmación te llega por correo de Google.</div>
-        <button class="btn" type="submit">Enviar datos</button>
-      </form>
+  <div class="panel">
+    <form id="form" novalidate>
+      <p class="t">Déjame tu email y te la envío. Un solo dato.</p>
+      <label class="l" for="email">Tu email</label>
+      <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="tu@email.com" required>
+      <label class="chk"><input type="checkbox" id="ok"><span>He leído la <a href="#privacidad">política de privacidad</a> y acepto que me enviéis la guía y contenido educativo de ALEXUS por email. Puedo darme de baja cuando quiera.</span></label>
+      <div class="err" id="err" role="alert"></div>
+      <button class="btn" type="submit" id="enviar">Quiero la guía gratis</button>
+    </form>
+    <div class="ok" id="okmsg" role="status">
+      <h3>¡Listo!</h3>
+      <p id="okt">Apuntado. Te la envío a tu correo en cuanto esté lista.</p>
+      <a class="btn" id="descarga" href="#" target="_blank" rel="noopener" style="display:none" data-cta="descarga-guia">Descargar la guía</a>
     </div>
   </div>
 </div></section>
 
-<section id="tortuga"><div class="wrap">
-  <div style="text-align:center">
-    <div class="kick">Por dentro</div>
-    <h2 class="rv">Cómo funciona <span class="rojo">TORTUGA</span></h2>
-    <p class="intro-t">Cuatro piezas, una detrás de otra. Cada una con su riesgo a la vista.</p>
-  </div>
-  <div class="flujo">
-    <div class="nodo rv tilt"><div class="nb">01</div><h3>Tus USDT</h3><p>Una stablecoin: moneda digital diseñada para valer 1 dólar.</p><div class="rz"><b>Riesgo</b>Puede perder su paridad con el dólar.</div></div>
-    <div class="enlace" aria-hidden="true"><i></i></div>
-    <div class="nodo rv tilt"><div class="nb">02</div><h3>Blockchain</h3><p>Una red pública donde cada operación queda registrada y se puede comprobar.</p><div class="rz"><b>Riesgo</b>Las operaciones no se pueden deshacer: un error al enviar no tiene vuelta atrás.</div></div>
-    <div class="enlace" aria-hidden="true"><i></i></div>
-    <div class="nodo rv tilt"><div class="nb">03</div><h3>DEX</h3><p>Un exchange descentralizado: los fondos se mueven con contratos inteligentes, sin un banco en medio.</p><div class="rz"><b>Riesgo</b>Un contrato puede tener fallos o ser atacado.</div></div>
-    <div class="enlace" aria-hidden="true"><i></i></div>
-    <div class="nodo rv tilt"><div class="nb">04</div><h3>Interés compuesto</h3><p>Lo que se genera se reinvierte y vuelve a generar sobre una base mayor.</p><div class="rz"><b>Riesgo</b>El rendimiento no está garantizado: puede bajar o ser cero.</div></div>
-    <div class="bucle" aria-hidden="true"><span>↻ lo generado se reinvierte</span></div>
-  </div>
-</div></section>
-
-<section id="como"><div class="wrap">
-  <div class="kick">Cómo funciona</div>
-  <h2 class="rv">Tres pasos, <span class="rojo">sin letra pequeña</span></h2>
-  <div class="pasos">
-    <div class="rv tilt paso"><h3>Déjanos tus datos</h3><p>Nombre y contacto. Un minuto. Solo los usamos para organizar tu llamada.</p></div>
-    <div class="rv tilt paso"><h3>Reserva tu llamada</h3><p>Eliges el día y la hora que mejor te vengan. Te llamo yo, te explico qué hacemos y resuelvo tus dudas.</p></div>
-    <div class="rv tilt paso"><h3>Hablamos y decides</h3><p>Te explico cómo funciona y cuáles son los riesgos. Si te interesa, te cuento los siguientes pasos. Sin presión.</p></div>
+<section id="prueba"><div class="wrap">
+  <div class="kick">Compruébalo tú mismo</div>
+  <h2>Todo lo que publico <span class="rojo">es público</span></h2>
+  <div class="prueba">
+    <div>
+      <p>Llevo publicando educación financiera en YouTube desde 2023. No hay testimonios inventados ni capturas retocadas: mira los vídeos y juzga por ti mismo.</p>
+      <div class="redes">
+        <a href="https://www.youtube.com/@AlexusCripto" target="_blank" rel="noopener" data-cta="red-youtube">YouTube</a>
+        <a href="https://www.instagram.com/alexuscripto/" target="_blank" rel="noopener" data-cta="red-instagram">Instagram</a>
+        <a href="https://www.threads.com/@alexuscripto" target="_blank" rel="noopener" data-cta="red-threads">Threads</a>
+      </div>
+    </div>
+    <div class="quien" style="grid-template-columns:1fr;gap:0">
+      <div class="vwrap" id="vw"><video id="vid" controls playsinline preload="none" poster="poster.jpg" aria-label="Alejandro explica qué hacemos"><source src="video_landing_v2.mp4" type="video/mp4"></video></div>
+      <p class="nota" style="margin-top:10px">Imagen y voz recreadas digitalmente a partir de mi imagen y mi guion.</p>
+    </div>
   </div>
 </div></section>
 
-<section id="que"><div class="wrap">
-  <div class="kick">Lo que hacemos</div>
-  <h2 class="rv">Educación primero. <span class="rojo">Decides tú.</span></h2>
-  <div class="dos">
-    <div class="rv tilt caja si"><h3>Sí hacemos</h3><ul>
-      <li>Invertir USDT (moneda digital ligada al dólar) en la blockchain, a través de un exchange descentralizado (DEX)</li>
-      <li>Aprovechar el efecto del interés compuesto, con cálculos que puedes comprobar</li>
-      <li>Explicar los riesgos de forma clara antes de que decidas nada</li>
-      <li>Acompañarte en una comunidad donde se pregunta sin vergüenza</li>
-    </ul></div>
-    <div class="rv tilt caja no"><h3>No hacemos</h3><ul>
-      <li>Trading ni señales de compra o venta</li>
-      <li>Prometer ingresos ni rentabilidades garantizadas</li>
-      <li>Venderte «ingresos pasivos sin riesgo»</li>
-      <li>Presionarte para decidir en la llamada</li>
-    </ul></div>
+<section id="quien"><div class="wrap quien">
+  <figure><img src="quien.jpg" alt="Alejandro Santana" width="720" height="900" loading="lazy"></figure>
+  <div>
+    <div class="kick">Quién soy</div>
+    <h2>Soy Alejandro. <span class="rojo">Y esto va sin humo.</span></h2>
+    <p style="margin-top:14px">Soy de Las Palmas de Gran Canaria. Creé ALEXUS para explicar de forma sencilla cómo funciona el dinero y el interés compuesto con USDT en la blockchain, con números que puedes comprobar.</p>
+    <p>No soy asesor financiero y no te voy a decir qué hacer con tu dinero. Te cuento cómo funciona y los riesgos sin maquillarlos. Decides tú.</p>
+    <div class="firma">Alejandro Santana</div>
+  </div>
+</div></section>
+
+<section id="llamada" class="llamada"><div class="wrap">
+  <div class="kick">Si prefieres hablar</div>
+  <h2>Reserva una <span class="rojo">llamada gratuita</span></h2>
+  <p class="t">Te cuento qué hacemos en la comunidad, respondo tus dudas y vemos si encaja contigo. Sin presión y sin compromiso.</p>
+  <a class="btn" id="b-llamada" href="https://calendar.app.google/1qGZqvc1hwNguiFb8" target="_blank" rel="noopener" data-cta="llamada">Elegir día y hora</a>
+  <div class="agenda" id="agenda">
+    <iframe id="calf" title="Agenda para reservar la llamada" loading="lazy"></iframe>
+    <div class="alt">¿No se ve? <a href="https://calendar.app.google/1qGZqvc1hwNguiFb8" target="_blank" rel="noopener">Ábrela en otra pestaña</a>.</div>
   </div>
 </div></section>
 
 <section id="faq"><div class="wrap">
-  <div class="kick">Preguntas frecuentes</div>
-  <h2 class="rv">Lo que <span class="rojo">suelen preguntar</span></h2>
-  <div style="margin-top:34px">
-    <details><summary>¿Me aseguráis que voy a ganar dinero?</summary><p>No. Nadie puede asegurarlo. El rendimiento no está garantizado, puede variar y puedes perder parte o todo lo invertido. Por eso explicamos los riesgos antes de que decidas.</p></details>
-    <details><summary>¿Qué es exactamente lo que hacéis en TORTUGA?</summary><p>Invertimos en USDT, una moneda digital ligada al dólar, en la blockchain mediante un exchange descentralizado (DEX), y aprovechamos el efecto del interés compuesto. No hacemos trading.</p></details>
-    <details><summary>¿Qué pasa en la llamada?</summary><p>Te cuento qué hacemos en la comunidad, respondo tus dudas y vemos si encaja contigo. No tienes obligación de nada.</p></details>
-    <details><summary>¿Cuánto cuesta la llamada?</summary><p>Nada. La llamada es gratuita y sin compromiso.</p></details>
-    <details><summary>¿Los vídeos están hechos con IA?</summary><p>Sí. Los vídeos de presentador llevan la etiqueta «Creado con IA».</p></details>
-    <details><summary>¿Qué hacéis con mis datos?</summary><p>Solo los usamos para organizar tu llamada y, si lo aceptas, enviarte contenido. Puedes pedir que los borremos cuando quieras. Abajo, la política de privacidad.</p></details>
+  <h2>Preguntas <span class="rojo">frecuentes</span></h2>
+  <div style="margin-top:20px">
+    <details><summary>¿Me aseguráis que voy a ganar dinero?</summary><p>No. Nadie puede asegurarlo. El rendimiento no está garantizado, puede variar y puedes perder parte o todo lo invertido. Por eso explico los riesgos antes de que decidas nada.</p></details>
+    <details><summary>¿Cuánto cuesta?</summary><p>La guía, el grupo y la llamada son gratis. Nunca te pediré dinero para hablar conmigo.</p></details>
+    <details><summary>¿Qué pasa en la llamada?</summary><p>Te cuento qué hacemos, resuelvo tus dudas y vemos si encaja contigo. No tienes obligación de nada.</p></details>
+    <details><summary>¿Qué hacéis con mis datos?</summary><p>Solo los usamos para enviarte la guía y, si lo aceptas, contenido educativo. Puedes pedir que los borremos cuando quieras.</p></details>
   </div>
 </div></section>
 </main>
 
 <footer id="privacidad"><div class="wrap">
-  <div class="aviso"><strong>Aviso importante.</strong> Contenido educativo. No es asesoramiento financiero ni una recomendación de inversión. Invertir conlleva riesgo de pérdida. Los ejemplos con rentabilidad son hipotéticos y no están garantizados. Rentabilidades pasadas no garantizan rentabilidades futuras.</div>
-  <p><strong>Política de privacidad (resumen).</strong> Responsable: Alejandro Santana Marrero, NIF 45349182J. Contacto: ale.santanamarrero@gmail.com. Finalidad: gestionar tu solicitud de llamada y, si lo aceptas, enviarte contenido educativo. Base legal: tu consentimiento (art. 6.1.a RGPD). Conservación: mientras dure la relación o hasta que lo retires. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo al contacto indicado, y reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
-  <p style="margin-top:12px"><strong>Transparencia.</strong> Si más adelante te recomiendo registrarte en una plataforma, te lo diré claramente y, si el enlace es de referido, también te lo indicaré: «Enlace de referido». Nunca te pediré dinero para hablar conmigo.</p>
-  <p style="margin-top:18px">© ALEXUS · Instagram @AlexusCripto · YouTube ALEXUS</p>
+  <div class="riesgo"><b>Riesgos a tener en cuenta:</b> el rendimiento no está garantizado y puede variar o ser cero; los contratos inteligentes pueden tener fallos o ser atacados; una stablecoin puede perder su paridad con el dólar; las criptomonedas no están cubiertas por ningún fondo de garantía y puedes perder todo lo invertido. Invierte solo dinero que no necesites.</div>
+  <p><b>Aviso importante.</b> Contenido educativo. No es asesoramiento financiero ni una recomendación de inversión. Invertir conlleva riesgo de pérdida. Los ejemplos con rentabilidad son hipotéticos y no están garantizados. Rentabilidades pasadas no garantizan rentabilidades futuras.</p>
+  <p><b>Política de privacidad (resumen).</b> Responsable: Alejandro Santana Marrero, NIF 45349182J. Contacto: ale.santanamarrero@gmail.com. Finalidad: enviarte la guía y, si lo aceptas, contenido educativo, y gestionar tu solicitud de llamada. Base legal: tu consentimiento (art. 6.1.a RGPD). Conservación: mientras dure la relación o hasta que lo retires. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo al contacto indicado, y reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+  <p><b>Transparencia.</b> Si más adelante te recomiendo registrarte en una plataforma, te lo diré claramente y, si el enlace es de referido, también te lo indicaré: «Enlace de referido». Nunca te pediré dinero para hablar conmigo.</p>
+  <p>© ALEXUS · Instagram @AlexusCripto · YouTube ALEXUS</p>
 </div></footer>
-<a class="btn fijo" id="fijo" href="#reserva" data-evento="reservar">Reservar llamada gratuita</a>
+
+<div id="fijo"><a class="btn" id="b-fijo" href="#guia" data-cta="fijo">Quiero la guía gratis</a></div>
 
 <script>
-/* ===== CONFIGURACIÓN (rellenar antes de publicar) ===== */
+/* ===== CONFIGURACIÓN: sustituir solo estos marcadores ===== */
 var CONFIG = {
-  FORM_URL: "https://docs.google.com/forms/d/1yUNP2O73qmImKLxI9FArvYWqVR7ZSvMMM9ufWECj4Eo/formResponse",        // dirección que recibe el formulario (Formspree, Google Forms, n8n…). Vacío = modo prueba.
-  ANALITICA_CF: "",   // token de Cloudflare Web Analytics (gratis, sin cookies). Vacío = sin medición.
-  VISITAS_URL: "",    // beacon de visitas (POST JSON: fecha, evento, ref, red, referrer, ua). Vacío = no envía.
-  CALENDARIO_URL: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP"  // enlace de reserva (Calendly, Cal.com, Google Calendar…)
+  WHATSAPP_URL: "",   // ← PEGAR AQUÍ el enlace de invitación del grupo o canal de WhatsApp (https://chat.whatsapp.com/… o https://whatsapp.com/channel/…). Vacío = el botón de WhatsApp no se muestra.
+  GUIA_URL: "",       // ← PEGAR AQUÍ el enlace de descarga del PDF de la guía. Vacío = tras dejar el email se dice que se enviará por correo.
+  FORM_URL: "https://docs.google.com/forms/d/1yUNP2O73qmImKLxI9FArvYWqVR7ZSvMMM9ufWECj4Eo/formResponse",
+  CALENDARIO_URL: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP"
 };
 var $ = function(id){ return document.getElementById(id); };
 var REF = (function(){
@@ -448,238 +251,57 @@ var REF = (function(){
   try { if(r) sessionStorage.setItem('alexus_ref', r); else r = sessionStorage.getItem('alexus_ref') || ''; } catch(_){}
   return r || 'directo';
 })();
-if (!CONFIG.FORM_URL || !CONFIG.CALENDARIO_URL) $('prueba').style.display = 'block';
-function redDe(ref){
-  var s=(ref||'').toLowerCase();
-  if(/instagram|\big\b|^ig$|_ig_|-ig-/.test(s)) return 'instagram';
-  if(/facebook|\bfb\b|^fb$|_fb_|-fb-/.test(s)) return 'facebook';
-  if(/threads|\bth\b|^th$|_th_|-th-/.test(s)) return 'threads';
-  if(/youtube|\byt\b|^yt$|_yt_|-yt-/.test(s)) return 'youtube';
-  if(/whatsapp|\bwa\b|^wa$|_wa_|-wa-/.test(s)) return 'whatsapp';
-  if(!s || s==='directo') return 'directo';
-  return 'otro';
+function evento(nombre){
+  try{ if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({event:true, path:'evento/'+nombre+'/'+REF.replace(/[^A-Za-z0-9_|=-]/g,'').slice(0,40), title:nombre}); }catch(_){}
 }
-function medir(evento){
-  var carga={
-    fecha: new Date().toISOString(),
-    evento: String(evento||'pageview').slice(0,40),
-    ref: String(REF||'directo').slice(0,80),
-    red: redDe(REF),
-    referrer: String(document.referrer||'').slice(0,300),
-    ua: String(navigator.userAgent||'').slice(0,300)
-  };
-  try{
-    if(CONFIG.VISITAS_URL){
-      fetch(CONFIG.VISITAS_URL, {method:'POST', mode:'no-cors', headers:{'Content-Type':'application/json'}, body: JSON.stringify(carga), keepalive:true}).catch(function(){});
-    }
-  }catch(_){}
+/* Botón de WhatsApp: solo si hay enlace */
+if(CONFIG.WHATSAPP_URL){
+  $('b-wa').href = CONFIG.WHATSAPP_URL; $('b-wa').style.display = '';
+  $('b-guia').className = 'btn sec'; $('b-guia').textContent = 'Prefiero la guía gratis';
+  $('b-fijo').className = 'btn wa'; $('b-fijo').textContent = 'Unirme gratis a WhatsApp'; $('b-fijo').href = CONFIG.WHATSAPP_URL; $('b-fijo').target = '_blank'; $('b-fijo').rel = 'noopener';
 }
-medir('pageview');
+/* Medir clics en los CTAs */
 document.addEventListener('click', function(e){
-  var a=e.target.closest && e.target.closest('[data-evento="reservar"]');
-  if(a) medir('reservar');
+  var a = e.target.closest ? e.target.closest('[data-cta]') : null;
+  if(a) evento('clic-' + a.getAttribute('data-cta'));
 });
+/* Barra fija en móvil */
+(function(){
+  var b = $('fijo'), tope = $('guia'), llam = $('llamada');
+  function mira(){ var r = tope.getBoundingClientRect(), l = llam.getBoundingClientRect();
+    var enGuia = r.top < innerHeight*0.8 && r.bottom > 0, enLlam = l.top < innerHeight*0.8;
+    b.classList.toggle('ver', scrollY > innerHeight*0.6 && !enGuia && !enLlam); }
+  addEventListener('scroll', mira, {passive:true}); mira();
+})();
+/* Guía: un solo dato (email) → Google Form con el ref */
 $('form').addEventListener('submit', async function(e){
   e.preventDefault();
-  var n=$('nombre').value.trim(), m=$('email').value.trim(), t=$('tel').value.trim();
-  if(!n || !/^\S+@\S+\.\S+$/.test(m) || t.replace(/\D/g,'').length<8){ $('err').textContent='Revisa nombre, email y teléfono.'; return; }
-  if(!$('ok').checked){ $('err').textContent='Tienes que aceptar la política de privacidad para enviar tus datos.'; return; }
-  $('err').textContent='';
-  if(CONFIG.FORM_URL){
-    try{
-      var body = new URLSearchParams({
-        'entry.13954261': n, 'entry.1057197500': m, 'entry.1402303888': t,
-        'entry.841966035': 'Privacidad: SI; contenido: ' + ($('ok2').checked ? 'SI' : 'NO'),
-        'entry.507485429': new Date().toISOString(),
-        'entry.2112854113': REF
-      });
-      await fetch(CONFIG.FORM_URL, {method:'POST', mode:'no-cors', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: body});
-    }catch(_){ $('err').textContent='No se ha podido enviar. Inténtalo de nuevo en un momento.'; return; }
-  }
-  medir('formulario');
-  $('okmsg').hidden = false;
-  $('form').querySelector('button[type=submit]').disabled = true;
-});
-
-/* ===== medición sin cookies (Cloudflare Web Analytics) ===== */
-if(CONFIG.ANALITICA_CF){var cfb=document.createElement('script');cfb.defer=true;cfb.src='https://static.cloudflareinsights.com/beacon.min.js';cfb.setAttribute('data-cf-beacon',JSON.stringify({token:CONFIG.ANALITICA_CF}));document.head.appendChild(cfb);}
-/* ===== intro: se quita sola o al tocar ===== */
-(function(){var it=$('intro');if(!it)return;function fuera(){if(it.parentNode)it.parentNode.removeChild(it)}
-  if(document.documentElement.classList.contains('intro')){it.addEventListener('click',function(){it.style.animation='introOut .3s forwards';setTimeout(fuera,300)});setTimeout(fuera,2300)}else fuera();})();
-/* ===== reproductor propio ===== */
-(function(){
-  var v=$('vid'),w=$('vw');if(!v||!w)return;
-  var I={play:'<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>',pausa:'<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',
-    son:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg>',
-    mudo:'<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 5V4L8 9H4zm15.6 3 2.2-2.2-1.4-1.4-2.2 2.2-2.2-2.2-1.4 1.4 2.2 2.2-2.2 2.2 1.4 1.4 2.2-2.2 2.2 2.2 1.4-1.4z"/></svg>',
-    fs:'<svg viewBox="0 0 24 24"><path d="M5 5h5v2H7v3H5zm9 0h5v5h-2V7h-3zM5 14h2v3h3v2H5zm12 0h2v5h-5v-2h3z"/></svg>'};
-  function mm(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
-  function pinta(){$('vpp').innerHTML=v.paused?I.play:I.pausa;$('vpp').setAttribute('aria-label',v.paused?'Reproducir':'Pausar');$('vmute').innerHTML=v.muted?I.mudo:I.son;$('vmute').setAttribute('aria-label',v.muted?'Activar sonido':'Silenciar')}
-  $('vfs').innerHTML=I.fs;pinta();
-  function alterna(){if(v.paused)v.play();else v.pause()}
-  $('vplay').addEventListener('click',function(){v.muted=false;v.play()});
-  v.addEventListener('click',alterna);$('vpp').addEventListener('click',alterna);
-  v.addEventListener('play',function(){w.classList.add('on','jugando');pinta()});
-  v.addEventListener('pause',function(){w.classList.remove('jugando');pinta()});
-  v.addEventListener('ended',function(){w.classList.remove('on','jugando');v.currentTime=0;pinta()});
-  v.addEventListener('timeupdate',function(){var p=v.duration?v.currentTime/v.duration*100:0;$('vfill').style.width=p+'%';$('vprog').setAttribute('aria-valuenow',Math.round(p));$('vtime').textContent=mm(v.currentTime)});
-  v.addEventListener('volumechange',pinta);
-  function salta(e){var b=$('vprog').getBoundingClientRect();if(v.duration)v.currentTime=Math.min(1,Math.max(0,(e.clientX-b.left)/b.width))*v.duration}
-  $('vprog').addEventListener('click',salta);
-  $('vprog').addEventListener('keydown',function(e){if(!v.duration)return;if(e.key==='ArrowRight')v.currentTime=Math.min(v.duration,v.currentTime+5);if(e.key==='ArrowLeft')v.currentTime=Math.max(0,v.currentTime-5)});
-  $('vmute').addEventListener('click',function(){v.muted=!v.muted});
-  $('vfs').addEventListener('click',function(){if(document.fullscreenElement){document.exitFullscreen();return}if(w.requestFullscreen)w.requestFullscreen();else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()});
-})();
-/* ===== botón fijo en móvil ===== */
-(function(){
-  var b=$('fijo'),dentro=false;if(!b)return;
-  function mira(){b.classList.toggle('ver',scrollY>innerHeight*.7&&!dentro)}
-  if('IntersectionObserver' in window)new IntersectionObserver(function(es){dentro=es[0].isIntersecting;mira()},{threshold:.15}).observe($('reserva'));
-  window.addEventListener('scroll',mira,{passive:true});mira();
-})();
-</script>
-
-<script src="three.min.js"></script>
-<script>
-(function(){
-  document.documentElement.classList.add('js');
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var els=[].slice.call(document.querySelectorAll('.rv'));
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
-    els.forEach(function(e){io.observe(e)});
-  } else els.forEach(function(e){e.classList.add('in')});
-  if(reduce) return;
-  var tl=[].slice.call(document.querySelectorAll('.tilt'));
-  tl.forEach(function(el){
-    el.addEventListener('mousemove',function(ev){
-      var b=el.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width-.5,y=(ev.clientY-b.top)/b.height-.5;
-      el.style.transform='perspective(900px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateZ(8px)';
+  var m = $('email').value.trim();
+  if(!/^\S+@\S+\.\S+$/.test(m)){ $('err').textContent = 'Revisa tu email.'; return; }
+  if(!$('ok').checked){ $('err').textContent = 'Tienes que aceptar la política de privacidad.'; return; }
+  $('err').textContent = ''; $('enviar').disabled = true;
+  try{
+    var body = new URLSearchParams({
+      'entry.13954261': '(guía)', 'entry.1057197500': m, 'entry.1402303888': '',
+      'entry.841966035': 'GUIA: Privacidad SI; contenido: SI',
+      'entry.507485429': new Date().toISOString(),
+      'entry.2112854113': REF
     });
-    el.addEventListener('mouseleave',function(){el.style.transform=''});
-  });
-  var g=document.getElementById('glow'),pr=document.getElementById('prog'),hs=document.getElementById('hash');
-  var mx=0,my=0;
-  window.addEventListener('mousemove',function(e){g.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)';mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
-  function prog(){var h=document.documentElement.scrollHeight-innerHeight;pr.style.transform='scaleX('+(h>0?scrollY/h:0)+')'}
-  window.addEventListener('scroll',prog,{passive:true});prog();
-  var HX='0123456789abcdef';
-  function rhex(n){var o='';for(var i=0;i<n;i++)o+=HX[Math.random()*16|0];return o}
-  if(hs) setInterval(function(){hs.textContent='TX 0x'+rhex(4)+'…'+rhex(4)},140);
-  if(!window.THREE) return;
-  var cv=document.getElementById('fx'),R;
-  try{R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true})}catch(_){cv.style.display='none';return}
-  R.setPixelRatio(Math.min(devicePixelRatio,2));
-  var S=new THREE.Scene();S.fog=new THREE.Fog(0x000000,11,34);
-  var C=new THREE.PerspectiveCamera(50,1,.1,100);C.position.z=9;
-  var ROJO=0xff2a1f,foto=document.querySelector('.foto');
-  function phex(n,l){var o='',x=(n*2654435761)>>>0;for(var i=0;i<l;i++){x=(x*1103515245+12345)>>>0;o+=HX[(x>>>16)&15]}return o}
-  var texs=[];
-  function tex(n){
-    if(texs[n]) return texs[n];
-    var c=document.createElement('canvas');c.width=c.height=256;var x=c.getContext('2d');
-    var gr=x.createLinearGradient(0,0,256,256);gr.addColorStop(0,'#400704');gr.addColorStop(.55,'#120100');gr.addColorStop(1,'#000');
-    x.fillStyle=gr;x.fillRect(0,0,256,256);
-    x.strokeStyle='rgba(255,70,50,.3)';x.lineWidth=2;
-    for(var i=0;i<7;i++){var y=30+i*30,xx=30+((n*37+i*53)%150);x.beginPath();x.moveTo(14,y);x.lineTo(xx,y);x.lineTo(xx+16,y+16);x.lineTo(242,y+16);x.stroke();x.fillStyle='rgba(255,120,95,.9)';x.fillRect(xx-3,y-3,6,6)}
-    x.strokeStyle='#ff2a1f';x.lineWidth=8;x.strokeRect(4,4,248,248);
-    x.strokeStyle='rgba(255,150,130,.55)';x.lineWidth=2;x.strokeRect(20,20,216,216);
-    x.textAlign='center';x.textBaseline='middle';x.shadowColor='#ff2a1f';x.shadowBlur=22;x.fillStyle='#fff';
-    x.font='bold 28px Arial,sans-serif';x.fillText(n%2?'USDT':'BLOQUE',128,90);
-    x.font='bold 62px Arial,sans-serif';x.fillText('#'+(n+1),128,146);
-    x.shadowBlur=0;x.font='bold 17px Consolas,monospace';x.fillStyle='#ff9a80';x.fillText('0x'+phex(n+7,12),128,206);
-    var t=new THREE.CanvasTexture(c);t.anisotropy=R.capabilities.getMaxAnisotropy();return texs[n]=t;
+    await fetch(CONFIG.FORM_URL, {method:'POST', mode:'no-cors', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: body});
+  }catch(_){ $('err').textContent = 'No se ha podido enviar. Inténtalo de nuevo en un momento.'; $('enviar').disabled = false; return; }
+  evento('lead-guia');
+  $('form').style.display = 'none'; $('okmsg').style.display = 'block';
+  if(CONFIG.GUIA_URL){ $('descarga').href = CONFIG.GUIA_URL; $('descarga').style.display = 'inline-block'; $('okt').textContent = 'Apuntado. Aquí tienes la guía:'; }
+});
+/* Llamada: en móvil abre la agenda en pestaña nueva; en pantalla grande se abre aquí al primer clic */
+$('b-llamada').addEventListener('click', function(e){
+  if(innerWidth >= 760){
+    e.preventDefault();
+    var f = $('calf'); if(!f.src || f.src === location.href){ f.src = CONFIG.CALENDARIO_URL + '?gv=true'; }
+    $('agenda').style.display = 'block';
+    $('agenda').scrollIntoView({behavior:'smooth', block:'start'});
   }
-  var gc=document.createElement('canvas');gc.width=gc.height=128;var gx=gc.getContext('2d'),rg=gx.createRadialGradient(64,64,0,64,64,64);
-  rg.addColorStop(0,'rgba(255,255,255,1)');rg.addColorStop(.22,'rgba(255,255,255,.45)');rg.addColorStop(1,'rgba(255,255,255,0)');gx.fillStyle=rg;gx.fillRect(0,0,128,128);
-  var glowT=new THREE.CanvasTexture(gc);
-  function brillo(op,sc,col){var m=new THREE.Sprite(new THREE.SpriteMaterial({map:glowT,color:col||0xff3020,transparent:true,opacity:op,blending:THREE.AdditiveBlending,depthWrite:false}));m.scale.setScalar(sc);return m}
-  var BG=new THREE.BoxGeometry(.62,.62,.62),EG=new THREE.EdgesGeometry(BG),LG=new THREE.TorusGeometry(.1,.026,8,28);
-  var linkM=new THREE.MeshBasicMaterial({color:0xff5040});
-  function bloque(n,op){
-    var g=new THREE.Group(),cubo=new THREE.Group();
-    var m=new THREE.Mesh(BG,new THREE.MeshBasicMaterial({map:tex(n)}));
-    var em=new THREE.LineBasicMaterial({color:0xff6a55});
-    var e=new THREE.LineSegments(EG,em);e.scale.setScalar(1.02);
-    var gl=brillo(op,2.1);cubo.add(m,e);g.add(gl,cubo);
-    g.userData={cubo:cubo,em:em,gl:gl,op:op};return g;
-  }
-  function eslabon(){var a=new THREE.Mesh(LG,linkM);a.scale.x=1.7;return a}
-  // 1) anillo de bloques que orbita la foto
-  //    al bajar, el anillo se desenrolla en una cadena recta en el borde derecho
-  var N=16,R0=3.3,bl=[],ls=[],E=new THREE.Euler(),V=new THREE.Vector3(),QE=new THREE.Quaternion(),Q1=new THREE.Quaternion(),Q2=new THREE.Quaternion(),ZA=new THREE.Vector3(0,0,1),QX=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1,0,0),Math.PI/2);
-  for(var i=0;i<N;i++){
-    var b=bloque(i,.38);S.add(b);bl.push(b);
-    for(var k=0;k<2;k++){var l=eslabon();S.add(l);ls.push({m:l,i:i,k:k})}
-  }
-  var pulsos=[];
-  for(var i=0;i<6;i++){var p=brillo(1,.6,0xffb09a);S.add(p);pulsos.push({s:p,a:Math.random()*6.28,v:.35+Math.random()*.45})}
-  var heroEl=document.querySelector('.hero'),HH=heroEl.offsetHeight;window.addEventListener('resize',function(){HH=heroEl.offsetHeight});
-  window.__minar=false;
-  if('IntersectionObserver' in window){var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)window.__minar=true})},{threshold:.35});[].forEach.call(document.querySelectorAll('section'),function(x){so.observe(x)})}
-  function mezcla(a,b,k){return a+(b-a)*k}
-  // 2) cadena larga al fondo que avanza sin parar
-  var fondo=new THREE.Group();S.add(fondo);var M=34,SP=1.5,LEN=M*SP,fb=[];
-  for(var i=0;i<M;i++){var b=bloque(i%16,.22),l1=eslabon(),l2=eslabon();l2.rotation.x=Math.PI/2;fondo.add(b,l1,l2);fb.push([b,l1,l2])}
-  fondo.position.set(5,-2,-14);fondo.rotation.set(.1,-.42,.5);
-  // 3) red de nodos (la red descentralizada)
-  var NN=90,np=[],ppos=new Float32Array(NN*3);
-  for(var i=0;i<NN;i++){var v=new THREE.Vector3((Math.random()-.5)*32,(Math.random()-.5)*22,-5-Math.random()*15);np.push(v);ppos[i*3]=v.x;ppos[i*3+1]=v.y;ppos[i*3+2]=v.z}
-  var lp=[];for(var i=0;i<NN;i++)for(var j=i+1;j<NN;j++)if(np[i].distanceTo(np[j])<3.7)lp.push(np[i].x,np[i].y,np[i].z,np[j].x,np[j].y,np[j].z);
-  var red=new THREE.Group(),pg=new THREE.BufferGeometry(),lg=new THREE.BufferGeometry();
-  pg.setAttribute('position',new THREE.BufferAttribute(ppos,3));lg.setAttribute('position',new THREE.Float32BufferAttribute(lp,3));
-  red.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0xff5a45,size:.1,transparent:true,opacity:.9})));
-  red.add(new THREE.LineSegments(lg,new THREE.LineBasicMaterial({color:ROJO,transparent:true,opacity:.17})));
-  S.add(red);
-  var DN=260,dp=new Float32Array(DN*3);for(var i=0;i<DN*3;i++)dp[i]=(Math.random()-.5)*(i%3==2?12:26);
-  var dg=new THREE.BufferGeometry();dg.setAttribute('position',new THREE.BufferAttribute(dp,3));
-  var polvo=new THREE.Points(dg,new THREE.PointsMaterial({color:0xff7a65,size:.035,transparent:true,opacity:.6}));S.add(polvo);
-  function size(){R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()}
-  size();window.addEventListener('resize',size);
-  var VH=2*Math.tan(25*Math.PI/180)*9,t0=performance.now(),last=0,mina=0,minaT=-9,cmx=0,cmy=0;
-  (function loop(){
-    var t=(performance.now()-t0)/1000;last=t;
-    var w=innerWidth,h=innerHeight,u=VH/h,rc=foto.getBoundingClientRect();
-    cmx+=(mx-cmx)*.05;cmy+=(my-cmy)*.05;
-    var rad=Math.hypot(rc.width,rc.height)/2*u*(w>820?.86:.74),sR=rad/R0;
-    var cx=(rc.left+rc.width/2-w/2)*u,cy=-(rc.top+rc.height/2-h/2)*u;
-    E.set(-.28+cmy*.3,.62+cmx*.4,0);QE.setFromEuler(E);
-    var pz=Math.min(1,Math.max(0,(scrollY-HH*.2)/(HH*.7))),e2=pz*pz*(3-2*pz);
-    var sL=w>1240?.72:w>820?.5:.34,SPL=1.3*sL,LENL=N*SPL,borde=w>1240?Math.max(44,Math.min(150,(w-1080)/4+30)):w>820?24:11;
-    var xL=(w/2-borde)*u,desp=t*.25+scrollY*u*.35,ang=t*.09,yl=[];
-    for(var i=0;i<N;i++)yl[i]=LENL/2-((i*SPL+desp)%LENL);
-    if(window.__minar){window.__minar=false;var mj=0;for(var i=1;i<N;i++)if(Math.abs(yl[i])<Math.abs(yl[mj]))mj=i;mina=e2>.5?mj:(mina+5)%N;minaT=t}
-    if(t-minaT>2.6){minaT=t;mina=(mina+5)%N}
-    var f=Math.max(0,1-(t-minaT)/1.2),sc=mezcla(sR,sL,e2);
-    for(var i=0;i<N;i++){
-      var b=bl[i],d=b.userData,on=i===mina?f:0,a=i/N*Math.PI*2+ang;
-      V.set(Math.cos(a)*R0,Math.sin(a)*R0,0).applyEuler(E).multiplyScalar(sR);
-      b.position.set(mezcla(cx+V.x,xL,e2),mezcla(cy+V.y,yl[i],e2),mezcla(V.z,0,e2));
-      b.rotation.set(E.x*(1-e2),E.y*(1-e2),0);b.scale.setScalar(sc);
-      d.cubo.rotation.y=Math.sin(t*.7+i)*.6;d.cubo.rotation.x=Math.sin(t*.5+i*2)*.25;d.cubo.scale.setScalar(1+.45*on*on);
-      d.gl.material.opacity=d.op+1.3*on;d.gl.scale.setScalar(2.1+2.5*on);
-      d.em.color.setRGB(1,.42+.58*on,.33+.67*on);
-    }
-    for(var j=0;j<ls.length;j++){
-      var L=ls[j],fr=L.k?.63:.37,aa=(L.i+fr)/N*Math.PI*2+ang;
-      V.set(Math.cos(aa)*R0,Math.sin(aa)*R0,0).applyEuler(E).multiplyScalar(sR);
-      L.m.position.set(mezcla(cx+V.x,xL,e2),mezcla(cy+V.y,yl[L.i]-fr*SPL,e2),mezcla(V.z,0,e2));
-      Q1.setFromAxisAngle(ZA,aa+Math.PI/2).premultiply(QE);Q2.setFromAxisAngle(ZA,Math.PI/2);
-      if(L.k){Q1.multiply(QX);Q2.multiply(QX)}
-      L.m.quaternion.copy(Q1).slerp(Q2,e2);L.m.scale.set(1.7*sc,sc,sc);
-    }
-    for(var i=0;i<pulsos.length;i++){var p=pulsos[i];p.a+=p.v*.016;V.set(Math.cos(p.a+ang)*R0,Math.sin(p.a+ang)*R0,0).applyEuler(E).multiplyScalar(sR);p.s.position.set(cx+V.x,cy+V.y,V.z);p.s.scale.setScalar(.6*sR);p.s.material.opacity=(.6+.4*Math.sin(t*6+i))*(1-e2)}
-    for(var i=0;i<M;i++){
-      var x=((i*SP+t*.45)%LEN)-LEN/2,q=fb[i];
-      q[0].position.x=x;q[0].userData.cubo.rotation.y=Math.sin(t*.6+i)*.5;
-      q[1].position.x=x+SP*.37;q[2].position.x=x+SP*.63;
-    }
-    red.rotation.y=t*.015+cmx*.15;red.rotation.x=cmy*.08;red.position.y=scrollY*.0016;
-    polvo.rotation.y=t*.02;polvo.position.y=scrollY*.0025;
-    fondo.position.y=-2+scrollY*.001;
-    R.render(S,C);requestAnimationFrame(loop);
-  })();
-})();
+});
 </script>
 </body>
 </html>
