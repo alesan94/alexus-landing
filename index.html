@@ -132,7 +132,7 @@ window.goatcounter={path:function(p){
   <h1>Entiende tu dinero <span class="rojo">antes de que otros decidan por ti</span></h1>
   <p class="sub">Te explico cómo funcionan el dinero, la blockchain y el interés compuesto, con sus riesgos a la vista. En español y sin promesas de rentabilidad.</p>
   <div class="acc">
-    <a class="btn wa" id="b-wa" href="#" data-cta="whatsapp" style="display:none" target="_blank" rel="noopener">Unirme gratis al grupo de WhatsApp</a>
+    <a class="btn wa" id="b-wa" href="#" data-cta="whatsapp" style="display:none" target="_blank" rel="noopener">Unirme gratis al canal de WhatsApp</a>
     <a class="btn" id="b-guia" href="#guia" data-cta="guia-hero">Quiero la guía gratis</a>
     <a class="btn ter" href="#llamada" data-cta="llamada-hero">Prefiero hablar contigo</a>
     <span class="nota">Gratis · Sin compromiso · No es asesoramiento financiero</span>
@@ -238,7 +238,7 @@ window.goatcounter={path:function(p){
 <script>
 /* ===== CONFIGURACIÓN: sustituir solo estos marcadores ===== */
 var CONFIG = {
-  WHATSAPP_URL: "",   // ← PEGAR AQUÍ el enlace de invitación del grupo o canal de WhatsApp (https://chat.whatsapp.com/… o https://whatsapp.com/channel/…). Vacío = el botón de WhatsApp no se muestra.
+  WHATSAPP_URL: "https://whatsapp.com/channel/0029Vb9bFoRJENy0OwOLc53L",   // enlace del canal de WhatsApp ALEXUS CRIPTO. Para cambiarlo, sustituir solo este texto. Vacío = el botón de WhatsApp no se muestra.
   GUIA_URL: "",       // ← PEGAR AQUÍ el enlace de descarga del PDF de la guía. Vacío = tras dejar el email se dice que se enviará por correo.
   FORM_URL: "https://docs.google.com/forms/d/1yUNP2O73qmImKLxI9FArvYWqVR7ZSvMMM9ufWECj4Eo/formResponse",
   CALENDARIO_URL: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP"
@@ -258,7 +258,7 @@ function evento(nombre){
 if(CONFIG.WHATSAPP_URL){
   $('b-wa').href = CONFIG.WHATSAPP_URL; $('b-wa').style.display = '';
   $('b-guia').className = 'btn sec'; $('b-guia').textContent = 'Prefiero la guía gratis';
-  $('b-fijo').className = 'btn wa'; $('b-fijo').textContent = 'Unirme gratis a WhatsApp'; $('b-fijo').href = CONFIG.WHATSAPP_URL; $('b-fijo').target = '_blank'; $('b-fijo').rel = 'noopener';
+  $('b-fijo').className = 'btn wa'; $('b-fijo').textContent = 'Unirme gratis al canal'; $('b-fijo').href = CONFIG.WHATSAPP_URL; $('b-fijo').setAttribute('data-cta','whatsapp-fijo'); $('b-fijo').target = '_blank'; $('b-fijo').rel = 'noopener';
 }
 /* Medir clics en los CTAs */
 document.addEventListener('click', function(e){
