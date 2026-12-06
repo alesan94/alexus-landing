@@ -270,6 +270,20 @@ details{border-bottom:1px solid rgba(225,6,0,.2)}
 @media (prefers-reduced-motion:reduce){.js .ht>*,.js .hero .foto,.cubo3,.cubo3 i,.onda,.vp-btn::before,.vp-btn::after,.enlace i,.cargando i{animation:none}}
 </style>
 <script>(function(){var d=document.documentElement;d.classList.add('js');if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;var v=null;try{v=sessionStorage.getItem('alexus_intro');sessionStorage.setItem('alexus_intro','1')}catch(e){}if(!v)d.classList.add('intro')})();</script>
+<script>
+window.goatcounter={path:function(p){
+  var path=(location.pathname||'/').replace(/\/index\.html$/,'/')||'/';
+  var ref='';
+  try{
+    var q=new URLSearchParams(location.search);
+    ref=q.get('ref')||q.get('utm_source')||q.get('utm_campaign')||q.get('utm_medium')||q.get('utm_content')||'';
+  }catch(e){}
+  ref=String(ref).replace(/[^A-Za-z0-9_-]/g,'').slice(0,64);
+  if(ref) return path.replace(/\/?$/,'/')+'ref/'+ref;
+  return path;
+}};
+</script>
+<script data-goatcounter="https://alexuscripto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div id="intro" aria-hidden="true"><div class="ic"><div class="cubo3"><i class="f1"><img src="logo.png" alt=""></i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div><div class="onda"></div><div class="iw">ALEXUS</div><div class="ig">Bloque génesis · educación financiera</div></div></div>
