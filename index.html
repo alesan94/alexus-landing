@@ -73,6 +73,14 @@ label.chk{display:flex;gap:12px;align-items:flex-start;font-size:13px;font-weigh
 .panel .btn{width:100%;margin-top:26px;text-align:center}
 .err{color:#ff6b63;font-size:13px;margin-top:8px;min-height:18px}
 .paso2,.paso3{display:none;text-align:center}
+.panel.ancho{max-width:900px}
+.ag-tit{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(22px,4vw,32px);letter-spacing:.5px;margin:0 0 8px}
+.ag-txt{color:var(--tenue);font-size:15px;margin:0 0 16px;line-height:1.5}
+.ag-txt a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.opcional{margin-top:28px;padding-top:22px;border-top:1px solid rgba(225,6,0,.28)}
+.okmsg{display:none;margin-top:12px;padding:12px 14px;border-radius:12px;border:1px solid rgba(80,200,120,.5);background:rgba(40,120,70,.15);color:#d8ffe6;font-size:14px}
+.okmsg:not([hidden]){display:block}
+.pg{display:none}
 .paso2 h3,.paso3 h3{font-family:'Anton';font-weight:400;font-size:34px;text-transform:uppercase;margin-bottom:12px}
 .paso2 p,.paso3 p{color:var(--tenue);margin-bottom:18px}
 .riesgo{max-width:620px;margin:28px auto 0;border:1px solid rgba(225,6,0,.6);background:rgba(225,6,0,.08);border-radius:12px;padding:14px 18px;font-size:13px;color:#e6e6e6;line-height:1.5}
@@ -268,7 +276,7 @@ details{border-bottom:1px solid rgba(225,6,0,.2)}
 <canvas id="fx" aria-hidden="true"></canvas><div class="glow" id="glow" aria-hidden="true"></div><div id="prog" aria-hidden="true"></div>
 <header><div class="wrap">
   <a class="marca" href="#"><img src="logo.png" alt="">ALEXUS</a>
-  <a class="btn peq" href="#reserva">Reservar llamada</a>
+  <a class="btn peq" href="#reserva" data-evento="reservar">Reservar llamada</a>
 </div></header>
 
 <main>
@@ -277,7 +285,7 @@ details{border-bottom:1px solid rgba(225,6,0,.2)}
   <h1>Deja de depender <span class="rojo">solo de tu sueldo</span></h1>
   <p class="sub">En TORTUGA aprendemos a aprovechar el efecto del interés compuesto invirtiendo USDT en la blockchain, con sus riesgos a la vista. Reserva una llamada gratuita y te explico cómo funciona.</p>
   <div class="acc">
-    <a class="btn" href="#reserva">Quiero reservar mi llamada</a>
+    <a class="btn" href="#reserva" data-evento="reservar">Quiero reservar mi llamada</a>
     <span class="nota">Llamada gratuita · sin promesas de rentabilidad</span>
   </div>
 </div>
@@ -293,7 +301,7 @@ details{border-bottom:1px solid rgba(225,6,0,.2)}
     <p>Trabajas todo el mes y el día 30 tu cuenta sigue igual. A menudo el problema no es cuánto ganas, sino que nadie te explicó cómo funciona el dinero.</p>
     <p>En <strong>TORTUGA</strong> aprendemos a construir sistemas paso a paso para que tu dinero trabaje: invertimos USDT en la blockchain, a través de un exchange descentralizado, y aprovechamos el efecto del interés compuesto. Sin trading ni señales.</p>
     <p>Eso sí, <strong>sin promesas</strong>: el rendimiento no está garantizado y toda inversión tiene riesgo. Por eso primero hablamos, te lo explico con calma y decides tú.</p>
-    <a class="btn" href="#reserva">Reservar mi llamada gratuita</a>
+    <a class="btn" href="#reserva" data-evento="reservar">Reservar mi llamada gratuita</a>
   </div>
 </div></section>
 
@@ -316,36 +324,27 @@ details{border-bottom:1px solid rgba(225,6,0,.2)}
   </div>
   <div class="rv riesgo"><strong>Riesgos a tener en cuenta:</strong> el rendimiento no está garantizado y puede variar o ser cero; los contratos inteligentes pueden tener fallos o ser atacados; una stablecoin puede perder su paridad con el dólar; las criptomonedas no están cubiertas por ningún fondo de garantía y puedes perder todo lo invertido. Invierte solo dinero que no necesites.</div>
   <div class="prueba" id="prueba"><strong>MODO PRUEBA:</strong> aún no hay destino configurado para el formulario ni el calendario (ver <code>CONFIG</code> al final del archivo). Lo que escribas aquí no se guarda ni se envía.</div>
-  <div class="panel tilt rv" id="panel">
-    <div class="pg"><span class="on" id="g1"></span><span id="g2"></span><span id="g3"></span></div>
+  <div class="panel tilt rv ancho" id="panel">
+    <h3 class="ag-tit">Elige el día y la hora</h3>
+    <p class="ag-txt">Reserva aquí mismo. Cuando confirmes el hueco, Google te enviará la confirmación por correo. Si no se ve la agenda, <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP" id="cal" target="_blank" rel="noopener">ábrela en otra pestaña</a>.</p>
+    <div class="agenda"><div class="cargando"><i></i>Cargando agenda…</div><iframe id="calf" title="Agenda para elegir el día y la hora de la llamada" src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP?gv=true" onload="if(this.src)this.previousElementSibling.style.display='none'"></iframe></div>
 
-    <form id="form" novalidate>
-      <label for="nombre" style="margin-top:0">Nombre</label>
-      <input id="nombre" name="nombre" type="text" autocomplete="given-name" required>
-      <label for="email">Email</label>
-      <input id="email" name="email" type="email" autocomplete="email" required>
-      <label for="tel">Teléfono (con prefijo)</label>
-      <input id="tel" name="telefono" type="tel" autocomplete="tel" placeholder="+34 …" required>
-      <label class="chk"><input type="checkbox" id="ok"><span>He leído la <a href="#privacidad">política de privacidad</a> y acepto que me contactéis por email, teléfono o WhatsApp para organizar mi llamada.</span></label>
-      <label class="chk"><input type="checkbox" id="ok2"><span>(Opcional) Quiero recibir contenido educativo de ALEXUS. Puedo darme de baja cuando quiera.</span></label>
-      <div class="err" id="err" role="alert"></div>
-      <button class="btn" type="submit">Continuar → elegir hora</button>
-    </form>
-
-    <div class="paso2" id="p2">
-      <h3>¡Casi listo, <span id="nom"></span>!</h3>
-      <p>Elige el día y la hora de tu llamada aquí mismo.</p>
-      <div class="agenda"><div class="cargando"><i></i>Cargando agenda…</div><iframe id="calf" title="Agenda para elegir el día y la hora de la llamada" onload="if(this.src)this.previousElementSibling.style.display='none'"></iframe></div>
-      <p class="nota" style="margin-top:12px">¿No se ve la agenda? <a href="#" id="cal" target="_blank" rel="noopener">Ábrela en otra pestaña</a></p>
-      <button class="btn" type="button" id="sigue">Ya he elegido mi hora ✓</button>
-    </div>
-
-    <div class="paso3" id="p3">
-      <div class="conf" aria-hidden="true"><div class="cubo3"><i class="f1">✓</i><i class="f2"></i><i class="f3"></i><i class="f4"></i><i class="f5"></i><i class="f6"></i></div><div class="onda"></div></div>
-      <span class="ig">Bloque confirmado · tu llamada</span>
-      <h3>Llamada <span class="rojo">reservada</span></h3>
-      <p>Perfecto. Te llamaré al número que has indicado en el día y la hora que elegiste. Recibirás la confirmación en tu email.</p>
-      <p class="nota">Si no puedes atender, cambia la cita desde el email de confirmación.</p>
+    <div class="opcional">
+      <h3 class="ag-tit">Opcional: déjame tus datos</h3>
+      <p class="ag-txt">No hace falta para reservar. Si quieres, los dejo por si hay que recontactarte.</p>
+      <form id="form" novalidate>
+        <label for="nombre" style="margin-top:0">Nombre</label>
+        <input id="nombre" name="nombre" type="text" autocomplete="given-name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="tel">Teléfono (con prefijo)</label>
+        <input id="tel" name="telefono" type="tel" autocomplete="tel" placeholder="+34 …" required>
+        <label class="chk"><input type="checkbox" id="ok"><span>He leído la <a href="#privacidad">política de privacidad</a> y acepto que me contactéis por email, teléfono o WhatsApp para organizar mi llamada.</span></label>
+        <label class="chk"><input type="checkbox" id="ok2"><span>(Opcional) Quiero recibir contenido educativo de ALEXUS. Puedo darme de baja cuando quiera.</span></label>
+        <div class="err" id="err" role="alert"></div>
+        <div class="okmsg" id="okmsg" hidden>Datos enviados. Si también reservas en la agenda, la confirmación te llega por correo de Google.</div>
+        <button class="btn" type="submit">Enviar datos</button>
+      </form>
     </div>
   </div>
 </div></section>
@@ -417,13 +416,14 @@ details{border-bottom:1px solid rgba(225,6,0,.2)}
   <p style="margin-top:12px"><strong>Transparencia.</strong> Si más adelante te recomiendo registrarte en una plataforma, te lo diré claramente y, si el enlace es de referido, también te lo indicaré: «Enlace de referido». Nunca te pediré dinero para hablar conmigo.</p>
   <p style="margin-top:18px">© ALEXUS · Instagram @AlexusCripto · YouTube ALEXUS</p>
 </div></footer>
-<a class="btn fijo" id="fijo" href="#reserva">Reservar llamada gratuita</a>
+<a class="btn fijo" id="fijo" href="#reserva" data-evento="reservar">Reservar llamada gratuita</a>
 
 <script>
 /* ===== CONFIGURACIÓN (rellenar antes de publicar) ===== */
 var CONFIG = {
   FORM_URL: "https://docs.google.com/forms/d/1yUNP2O73qmImKLxI9FArvYWqVR7ZSvMMM9ufWECj4Eo/formResponse",        // dirección que recibe el formulario (Formspree, Google Forms, n8n…). Vacío = modo prueba.
   ANALITICA_CF: "",   // token de Cloudflare Web Analytics (gratis, sin cookies). Vacío = sin medición.
+  VISITAS_URL: "",    // beacon de visitas (POST JSON: fecha, evento, ref, red, referrer, ua). Vacío = no envía.
   CALENDARIO_URL: "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2PpP33q1xshd6hXrOhzKliNExzQXL0rQst5OsUsPXy30_JRCignyd495ItZzsW0FinoVTML6KP"  // enlace de reserva (Calendly, Cal.com, Google Calendar…)
 };
 var $ = function(id){ return document.getElementById(id); };
@@ -435,18 +435,41 @@ var REF = (function(){
   return r || 'directo';
 })();
 if (!CONFIG.FORM_URL || !CONFIG.CALENDARIO_URL) $('prueba').style.display = 'block';
-function paso(n){
-  $('form').style.display = n===1 ? 'block' : 'none';
-  $('p2').style.display = n===2 ? 'block' : 'none';
-  $('p3').style.display = n===3 ? 'block' : 'none';
-  $('panel').classList.toggle('ancho', n===2);
-  ['g1','g2','g3'].forEach(function(g,i){ $(g).classList.toggle('on', i<n); });
+function redDe(ref){
+  var s=(ref||'').toLowerCase();
+  if(/instagram|\big\b|^ig$|_ig_|-ig-/.test(s)) return 'instagram';
+  if(/facebook|\bfb\b|^fb$|_fb_|-fb-/.test(s)) return 'facebook';
+  if(/threads|\bth\b|^th$|_th_|-th-/.test(s)) return 'threads';
+  if(/youtube|\byt\b|^yt$|_yt_|-yt-/.test(s)) return 'youtube';
+  if(/whatsapp|\bwa\b|^wa$|_wa_|-wa-/.test(s)) return 'whatsapp';
+  if(!s || s==='directo') return 'directo';
+  return 'otro';
 }
+function medir(evento){
+  var carga={
+    fecha: new Date().toISOString(),
+    evento: String(evento||'pageview').slice(0,40),
+    ref: String(REF||'directo').slice(0,80),
+    red: redDe(REF),
+    referrer: String(document.referrer||'').slice(0,300),
+    ua: String(navigator.userAgent||'').slice(0,300)
+  };
+  try{
+    if(CONFIG.VISITAS_URL){
+      fetch(CONFIG.VISITAS_URL, {method:'POST', mode:'no-cors', headers:{'Content-Type':'application/json'}, body: JSON.stringify(carga), keepalive:true}).catch(function(){});
+    }
+  }catch(_){}
+}
+medir('pageview');
+document.addEventListener('click', function(e){
+  var a=e.target.closest && e.target.closest('[data-evento="reservar"]');
+  if(a) medir('reservar');
+});
 $('form').addEventListener('submit', async function(e){
   e.preventDefault();
   var n=$('nombre').value.trim(), m=$('email').value.trim(), t=$('tel').value.trim();
   if(!n || !/^\S+@\S+\.\S+$/.test(m) || t.replace(/\D/g,'').length<8){ $('err').textContent='Revisa nombre, email y teléfono.'; return; }
-  if(!$('ok').checked){ $('err').textContent='Tienes que aceptar la política de privacidad para continuar.'; return; }
+  if(!$('ok').checked){ $('err').textContent='Tienes que aceptar la política de privacidad para enviar tus datos.'; return; }
   $('err').textContent='';
   if(CONFIG.FORM_URL){
     try{
@@ -456,18 +479,13 @@ $('form').addEventListener('submit', async function(e){
         'entry.507485429': new Date().toISOString(),
         'entry.2112854113': REF
       });
-      // Google Forms no devuelve respuesta legible desde otra web (modo no-cors): si no falla la red, se da por enviado.
       await fetch(CONFIG.FORM_URL, {method:'POST', mode:'no-cors', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: body});
     }catch(_){ $('err').textContent='No se ha podido enviar. Inténtalo de nuevo en un momento.'; return; }
   }
-  $('nom').textContent = n.split(' ')[0];
-  if(CONFIG.CALENDARIO_URL){ $('cal').href = CONFIG.CALENDARIO_URL; if(!$('calf').src) $('calf').src = CONFIG.CALENDARIO_URL + (CONFIG.CALENDARIO_URL.indexOf('?')<0 ? '?gv=true' : '&gv=true'); }
-  paso(2);
-  $('panel').scrollIntoView({block:'center'});
+  medir('formulario');
+  $('okmsg').hidden = false;
+  $('form').querySelector('button[type=submit]').disabled = true;
 });
-$('cal').addEventListener('click', function(ev){ if(!CONFIG.CALENDARIO_URL) ev.preventDefault(); });
-$('sigue').addEventListener('click', function(e){ e.preventDefault(); paso(3); $('panel').scrollIntoView({block:'center'}); });
-paso(1);
 
 /* ===== medición sin cookies (Cloudflare Web Analytics) ===== */
 if(CONFIG.ANALITICA_CF){var cfb=document.createElement('script');cfb.defer=true;cfb.src='https://static.cloudflareinsights.com/beacon.min.js';cfb.setAttribute('data-cf-beacon',JSON.stringify({token:CONFIG.ANALITICA_CF}));document.head.appendChild(cfb);}
