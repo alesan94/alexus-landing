@@ -170,6 +170,7 @@ window.goatcounter={path:function(p){
       <h3>¡Listo!</h3>
       <p id="okt">Apuntado. Te la envío a tu correo en cuanto esté lista.</p>
       <a class="btn" id="descarga" href="#" target="_blank" rel="noopener" style="display:none" data-cta="descarga-guia">Descargar la guía</a>
+      <a class="btn sec" id="ok-wa" href="#" target="_blank" rel="noopener" style="display:none;margin-top:12px" data-cta="whatsapp-post-guia">Unirme al canal de WhatsApp</a>
     </div>
   </div>
 </div></section>
@@ -260,8 +261,8 @@ function eventoGuia(){ if(guiaMedida) return; guiaMedida = true; evento('guia');
 /* Botón de WhatsApp: solo si hay enlace */
 if(CONFIG.WHATSAPP_URL){
   $('b-wa').href = CONFIG.WHATSAPP_URL; $('b-wa').style.display = '';
-  $('b-guia').className = 'btn sec'; $('b-guia').textContent = 'Prefiero la guía gratis';
-  $('b-fijo').className = 'btn wa'; $('b-fijo').textContent = 'Unirme gratis al canal'; $('b-fijo').href = CONFIG.WHATSAPP_URL; $('b-fijo').setAttribute('data-cta','whatsapp-fijo'); $('b-fijo').target = '_blank'; $('b-fijo').rel = 'noopener';
+  $('b-wa').className = 'btn sec'; $('b-wa').textContent = 'Prefiero unirme al canal de WhatsApp';
+  $('b-guia').parentNode.insertBefore($('b-wa'), $('b-guia').nextSibling); /* guía primero (CTA principal, OK Ale 9/12) */
 }
 /* Medir clics en los CTAs */
 document.addEventListener('click', function(e){
@@ -295,6 +296,7 @@ $('form').addEventListener('submit', async function(e){
   evento('lead-guia');
   eventoGuia();
   $('form').style.display = 'none'; $('okmsg').style.display = 'block';
+  if(CONFIG.WHATSAPP_URL){ $('ok-wa').href = CONFIG.WHATSAPP_URL; $('ok-wa').style.display = 'block'; }
   if(CONFIG.GUIA_URL){ $('descarga').href = CONFIG.GUIA_URL; $('descarga').style.display = 'inline-block'; $('okt').textContent = 'Apuntado. Aquí tienes la guía:'; }
 });
 /* Llamada: en móvil abre la agenda en pestaña nueva; en pantalla grande se abre aquí al primer clic */
