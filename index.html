@@ -254,6 +254,9 @@ var REF = (function(){
 function evento(nombre){
   try{ if(window.goatcounter && window.goatcounter.count) window.goatcounter.count({event:true, path:'evento/'+nombre+'/'+REF.replace(/[^A-Za-z0-9_|=-]/g,'').slice(0,40), title:nombre}); }catch(_){}
 }
+/* Evento evento/guia/<ref>: una sola vez por visita, al enviar el formulario de la guía o al pulsar su descarga */
+var guiaMedida = false;
+function eventoGuia(){ if(guiaMedida) return; guiaMedida = true; evento('guia'); }
 /* Botón de WhatsApp: solo si hay enlace */
 if(CONFIG.WHATSAPP_URL){
   $('b-wa').href = CONFIG.WHATSAPP_URL; $('b-wa').style.display = '';
@@ -263,7 +266,7 @@ if(CONFIG.WHATSAPP_URL){
 /* Medir clics en los CTAs */
 document.addEventListener('click', function(e){
   var a = e.target.closest ? e.target.closest('[data-cta]') : null;
-  if(a) evento('clic-' + a.getAttribute('data-cta'));
+  if(a){ evento('clic-' + a.getAttribute('data-cta')); if(a.getAttribute('data-cta') === 'descarga-guia') eventoGuia(); }
 });
 /* Barra fija en móvil */
 (function(){
@@ -290,6 +293,7 @@ $('form').addEventListener('submit', async function(e){
     await fetch(CONFIG.FORM_URL, {method:'POST', mode:'no-cors', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: body});
   }catch(_){ $('err').textContent = 'No se ha podido enviar. Inténtalo de nuevo en un momento.'; $('enviar').disabled = false; return; }
   evento('lead-guia');
+  eventoGuia();
   $('form').style.display = 'none'; $('okmsg').style.display = 'block';
   if(CONFIG.GUIA_URL){ $('descarga').href = CONFIG.GUIA_URL; $('descarga').style.display = 'inline-block'; $('okt').textContent = 'Apuntado. Aquí tienes la guía:'; }
 });
