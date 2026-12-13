@@ -224,5 +224,21 @@ var obs=new IntersectionObserver(function(v){v.forEach(function(x){if(x.isInters
 document.querySelectorAll('.rev').forEach(function(n){obs.observe(n)});
 })();
 </script>
+<!-- ALEXUS · medición de visitas /usdt/ -->
+<script>
+(function () {
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwnOdeOJpKzjJCgqjJVEsfSURw1iyJlEW3AQ15gbwPxDL90xql3Lej_aVkVy6n5xuz2/exec';
+  try {
+    var ref = new URLSearchParams(location.search).get('ref') || 'directo';
+    var dispositivo = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'movil' : 'escritorio';
+    var datos = new URLSearchParams({ ref: ref, ruta: '/usdt/', dispositivo: dispositivo });
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(ENDPOINT, datos);
+    } else {
+      fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', keepalive: true, body: datos });
+    }
+  } catch (e) { /* la medición nunca rompe la landing */ }
+})();
+</script>
 </body>
 </html>
